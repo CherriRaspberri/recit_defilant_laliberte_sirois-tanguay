@@ -17,6 +17,7 @@
 
 <body>
     <main id="recit">
+        <!-- #region Vue components -->
         <!-- Chapter navigation (Vue component) -->
         <div id="chapter-navigation" v-cloak>
             <nav class="chapter-nav shrikhand-regular">
@@ -55,7 +56,9 @@
         <div id="barre-progression">
             <div class="progression" :style="{ transform: 'scaleX(' + progress + ')' }"></div>
         </div>
+        <!-- #endregion -->
 
+        <!-- #region Chapter 01 -->
         <section class="chapter" id="ch01">
             <div class="ch01-text-container" id="ch01-text-container">
                 <div class="title shrikhand-regular" id="ch01-title">
@@ -102,7 +105,9 @@
                     id="nettoyeur"></img>
             </div>
         </section>
+        <!-- #endregion -->
 
+        <!-- #region Chapter 02 -->
         <!-- 
         Chapter 02 :
         Pool cleaning animation. The cleaner moves from left to right, 
@@ -166,7 +171,9 @@
                 <img src="./assets/images/ch-02/temp_pool_drain.png" alt="Drainer" id="drainer-img">
             </div>
         </section>
+        <!-- #endregion -->
 
+        <!-- #region Chapter 03 -->
         <!--
         Chapter 03 : 
         Cleaner animation. The cleaner shakes, makes its broom pop out, and moves on the screen to its proper place. The broom moves to its proper place with a drag animation. 
@@ -218,7 +225,7 @@
                 <!-- Column 02 -->
                 <div class="text-box contrail-one-regular ch03-element" id="ch03-textbox-02">
                     <div class="object" id="ch03-object">
-                        <!-- Object highlight : yellow circle behind to show off the broom-->
+                        <!-- Object highlight : yellow circle behind to show off the broom -->
                         <div id="ch03-object-highlight"></div>
                         <img src="./assets/images/temp/OL_piece_01.png" alt="Broom" id="ch03-object-img">
                     </div>
@@ -238,19 +245,53 @@
                 </div>
             </div>
         </section>
+        <!-- #endregion -->
 
+        <!-- #region Chapter 04 -->
         <!--
         Chapter 04 : 
+        Cleaner animation. The cleaner descends from the top of the screen to its proper place. A filter pops out of the cleaner. The filter moves to its proper place with a drag animation.
+
+        Animations :
+        *with scroll*
+        - The cleaner descends from the top of the screen to its proper place.
+        - The filter pops out of the cleaner.
+        - The filter moves to its proper place with a drag animation.
+
+        *idle*
+        - Background water movement animation.
         -->
         <section class="chapter" id="ch04">
             <!-- Water background -->
             <div id="ch04-water-bg"></div>
 
-            <div id="ch04-text-container">
-                <div class="title shrikhand-regular" id="ch04-title">
-                    <h2>Chapitre 04 : <br> Les composantes du nettoyeur - le filtre</h2>
+            <!-- Title -->
+            <div class="title shrikhand-regular" id="ch04-title">
+                <h2>Chapitre 04 : <br> Les composantes du nettoyeur - le filtre</h2>
+            </div>
+
+            <!-- 
+                Ch04 content container : 2 columns 
+                - Left column : cleaner + filter
+                - Right column : text box 1 + text box 2
+            -->
+            <div id="ch04-content-container">
+                <!-- Column 1 -->
+                <div id="ch-04-element">
+                    <div class="object" id="ch04-object">
+                        <!-- Object highlight : yellow circle behind to show off the filter -->
+                        <div id="ch04-object-highlight"></div>
+                        <img src="./assets/images/temp/OL_piece_02.webp" alt="Broom" id="ch04-object-img">
+                    </div>
+
+                    <div class="cleaner">
+                        <img src="./assets/images/temp/OL_nettoyeur_vue_trois_quart.png" alt="Cleaner"
+                            id="ch04-cleaner-img">
+                    </div>
                 </div>
-                <div class="text-box contrail-one-regular" id="ch04-textbox">
+
+                <!-- Column 2 -->
+                <div class="text-box contrail-one-regular ch04-element" id="ch04-textbox">
                     <p id="ch04-text01">
                         Le filtre agit comme le poumon du système de nettoyage. L'eau aspirée traverse les
                         micropores du
@@ -279,17 +320,12 @@
             </div>
 
             <div class="img-container">
-                <div class="cleaner">
-                    <img src="./assets/images/temp/OL_nettoyeur_vue_trois_quart.png" alt="Cleaner"
-                        id="ch04-cleaner-img">
-                </div>
-                <div class="object" id="ch04-object">
-                    <img src="./assets/images/temp/OL_piece_02.webp" alt="Broom" id="ch04-object-img">
-                </div>
-                <div class="treadmill"></div>
+
             </div>
         </section>
+        <!-- #endregion -->
 
+        <!-- #region Chapter 05 -->
         <!--
         Chapter 05 : 
         -->
@@ -337,7 +373,9 @@
                 <div class="tube"></div>
             </div>
         </section>
+        <!-- #endregion -->
 
+        <!-- #region Chapter 06 -->
         <section class="chapter" id="ch06">
             <div class="ch06-text-container" id="ch06-text-container">
                 <div class="title shrikhand-regular" id="ch06-title">
@@ -369,7 +407,9 @@
                     alt="Conseil de personne avec des têtes de nettoyeurs" class="conseil" id="conseil">
             </div>
         </section>
+        <!-- #endregion -->
 
+        <!-- #region Chapter 07 -->
         <section class="chapter" id="ch07">
             <div class="ch07-text-container" id="ch07-text-container">
                 <div class="title shrikhand-regular" id="ch07-title">
@@ -412,8 +452,10 @@
                     class="point-dinterrogation" id="point-dinterrogation">
             </div>
         </section>
+        <!-- #endregion -->
     </main>
 
+    <!-- #region JS imports -->
     <!-- GSAP + ScrollTrigger + extensions imports : animations -->
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
@@ -426,6 +468,7 @@
     <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js"></script>
     <!-- Local JavaScript imports : main.js will import every other JavaScript file -->
     <script type="module" src="js/main.js"></script>
+    <!-- #endregion -->
 </body>
 
 </html>

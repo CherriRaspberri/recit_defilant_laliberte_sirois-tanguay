@@ -33,11 +33,6 @@
     flex-direction: row;
     justify-content: space-between;
 
-    flex: 1;
-
-    min-height: 0;
-    width: 100%;
-
     text-align: justify;
 
     z-index: 1;
@@ -104,8 +99,6 @@
     position: relative;
     z-index: 5;
     width: 75%;
-
-    flex-shrink: 0;
 }
 
 /* Aligns text */
@@ -114,6 +107,8 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+
+    gap: 2.5rem;
 }
 /* puts text above elements and fixes bugs with GSAP animation */
 #ch03-text01,

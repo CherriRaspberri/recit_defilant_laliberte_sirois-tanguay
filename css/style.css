@@ -14,14 +14,15 @@
 
   --color-primary: #91DEF3;
   --color-primary-highlights: #BCEDF6;
-
   --color-secondary: #FFE66D;
   --color-secondary-highlights: #E3D26F;
-
   --color-third: #0e6c86;
   --color-fourth: #4490a5;
 
   --text-color-primary: #0b314e;
+  /* border color is the same as the text color */
+  --border-color: var(--text-color-primary);
+
 
   /* Variables used for background in chapters 03 - 04 - 05 */
   --water-bg-core: var(--color-white);
@@ -30,6 +31,7 @@
   --water-bg-base-light: var(--color-fourth);
   --water-bg-base-mid: var(--color-third);
   --water-bg-base-dark: var(--text-color-primary);
+
 }
 
 /* Google fonts */

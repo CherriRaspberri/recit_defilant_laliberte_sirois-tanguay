@@ -62,7 +62,7 @@ h2 {
 
     border-radius: 50%;
 
-    border: 3px solid var(--text-color-primary);
+    border: 3px solid var(--border-color);
 
     display: flex;
     align-items: center;
@@ -128,7 +128,7 @@ h2 {
     background: var(--color-secondary);
 
     color: var(--text-color-primary);
-    border: 5px solid var(--text-color-primary);
+    border: 5px solid var(--border-color);
     border-radius: 20px;
 
     box-shadow: 6px 6px 0px var(--text-color-primary);
