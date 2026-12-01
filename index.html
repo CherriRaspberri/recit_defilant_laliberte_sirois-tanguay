@@ -36,19 +36,19 @@
         <!-- API widget (Vue component) -->
         <div class="pool-weather-widget">
             <!-- Widget image : returns either a ready or waiting image depending on if isGoodPoolWeather is true or false -->
-            <img class="pool-weather-icon" :src="isGoodPoolWeather() ? './assets/images/widget_sun_img.jpg' : './assets/images/widget_rain_img.jpg'" :alt="isGoodPoolWeather() ? 'Pool cleaner ready' : 'Wait to clean pool'" />
+            <img class="pool-weather-icon"
+                :src="isGoodPoolWeather() ? './assets/images/widget_sun.svg' : './assets/images/widget_rain.svg'"
+                :alt="isGoodPoolWeather() ? 'Soleil' : 'Pluie'" />
 
             <!-- Widget information : displays the weather status and other relevant information -->
             <div class="pool-weather-info-container" v-cloak>
-                <div>
-                    <p class="pool-weather-text">
-                        {{ isGoodPoolWeather() ? "Va dehors et utilise ton nettoyeur!" : "Attends qu'il fasse plus beau."
-                        }}
-                    </p>
-                    <p class="pool-weather-stats">
-                        {{ temperature }}°C | {{ rain > 0 ? `Pluie (${rain} mm)` : "Pas de pluie" }}
-                    </p>
-                </div>
+                <p class="pool-weather-text contrail-one-regular">
+                    {{ isGoodPoolWeather() ? "Va dehors et utilise ton nettoyeur!" : "Attends qu'il fasse plus beau."
+                    }}
+                </p>
+                <p class="pool-weather-stats contrail-one-regular">
+                    {{ temperature }}°C | {{ rain > 0 ? `Pluie (${rain} mm)` : "Pas de pluie" }}
+                </p>
             </div>
         </div>
 
@@ -185,7 +185,7 @@
         -->
         <section class="chapter" id="ch03">
             <!-- Water background -->
-            <div id="ch03-water-bg" aria-hidden="true"></div>
+            <div id="ch03-water-bg"></div>
 
             <!-- Title -->
             <div class="title shrikhand-regular" id="ch03-title">
@@ -243,6 +243,9 @@
         Chapter 04 : 
         -->
         <section class="chapter" id="ch04">
+            <!-- Water background -->
+            <div id="ch04-water-bg"></div>
+
             <div id="ch04-text-container">
                 <div class="title shrikhand-regular" id="ch04-title">
                     <h2>Chapitre 04 : <br> Les composantes du nettoyeur - le filtre</h2>

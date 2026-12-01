@@ -78,9 +78,9 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
         )
 
         // Text animations
-        .to("#ch02-text01", { opacity: 1 }, "<1vw")
-        .to("#ch02-text02", { opacity: 1 }, "<1.5vw")
-        .to("#ch02-text03", { opacity: 1 }, "<0.75vw");
+        .to("#ch02-text01", { opacity: 1 }, "<25%")
+        .to("#ch02-text02", { opacity: 1 }, "<50%")
+        .to("#ch02-text03", { opacity: 1 }, "<75%");
 
     // Wiggle idle animation : wiggles the cleaner
     gsap.to("#cleaner",

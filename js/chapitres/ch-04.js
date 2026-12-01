@@ -12,6 +12,26 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
         }
     });
 
+    // Background animation (idle) :
+    // Moves the gradients to create a wave animation
+    gsap.timeline({ repeat: -1, yoyo: true })
+        .to("#ch04-water-bg", {
+            xPercent: 8,
+            yPercent: -5,
+            rotation: 3.5,
+            scale: 1.09,
+            duration: 4.2,
+            ease: "sine.inOut"
+        })
+        .to("#ch04-water-bg", {
+            xPercent: -7,
+            yPercent: 6,
+            rotation: -3,
+            scale: 1.03,
+            duration: 4.5,
+            ease: "sine.inOut"
+        });
+
     tlCh04.to("#ch04-title",
         {
             opacity: 1,

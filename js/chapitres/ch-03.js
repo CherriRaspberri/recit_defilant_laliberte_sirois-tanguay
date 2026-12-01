@@ -82,7 +82,7 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
     });
 
     // Background animation (idle) :
-    // MOves the gradients to create a wave animation
+    // Moves the gradients to create a wave animation
     gsap.timeline({ repeat: -1, yoyo: true })
         .to("#ch03-water-bg", {
             xPercent: 8,

@@ -16,6 +16,7 @@
 /* #region text areas */
 
 #ch02-text-container {
+    width: 75%;
     padding: 0 5%;
 }
 
@@ -28,7 +29,7 @@
     max-width: none;
 
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
 }
 
 /*

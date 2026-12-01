@@ -38,7 +38,7 @@ h2 {
     right: 2rem;
 
     transform: translateY(-50%);
-    
+
     z-index: 100;
 }
 
@@ -80,7 +80,7 @@ h2 {
     display: flex;
     align-items: center;
     justify-content: center;
-    
+
     color: var(--text-color-primary);
 
     text-decoration: none;
@@ -106,10 +106,82 @@ h2 {
 /* #endregion */
 
 /* #region API widget - Olivier Laliberté */
+/*
+    Weather widget :
+    - Yellow box that displays stats from external API
+    - Scales on hover 
+    - Displays every element in a column
+*/
+.pool-weather-widget {
+    position: fixed;
+    top: 5%;
+    right: 2rem;
 
-/* TODO : Styles here */
-.widget {
-    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+
+    max-width: 440px;
+    padding: 1rem 1.5rem;
+
+    background: var(--color-secondary);
+
+    color: var(--text-color-primary);
+    border: 5px solid var(--text-color-primary);
+    border-radius: 20px;
+
+    box-shadow: 6px 6px 0px var(--text-color-primary);
+
+    z-index: 100;
+
+    transition: transform 0.25s ease-in-out;
+}
+.pool-weather-widget:hover {
+    cursor: help;
+    transform: scale(1.01);
+}
+
+/* Weather status img */
+.pool-weather-icon {
+    width: 72px;
+    height: 72px;
+}
+
+/* Text Container - elements placed in the middle */
+.pool-weather-info-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pool-weather-text {
+    /* Removes margin to make elements closer */
+    margin: 0 0 0.45rem 0;
+
+    color: var(--text-color-primary);
+    font-size: 1.1rem;
+}
+
+/*
+    Weather stats :
+    - Displayed in pill shape
+    - Using active colors to create contrast with regular colors
+*/
+.pool-weather-stats {
+    display: inline-block;
+
+    margin: 0;
+    padding: 0.3rem 0.75rem;
+
+    background-color: var(--text-color-primary);
+
+    border: 3px solid var(--color-white);
+    border-radius: 25px;
+
+    color: var(--color-white);
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
 }
 
 /* #endregion */
