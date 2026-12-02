@@ -1,31 +1,175 @@
+/* Olivier Laliberte - 2026 */
+/*
+    Chapter 04 : 
+    - Background : moving gradient tides to simulate waves (idle animation) (darker than ch03)
+    - Displays elements in two columns (1 column is only images + 1 column is only text) 
+*/
 #ch04 {
-    background: linear-gradient(to bottom, var(--color-third), var(--color-fourth));
+    position: relative;
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100vh;
+    padding: 2.5% 7.5%;
+}
+/* gradient on top and at the bottom to give a smoother transition between chapters */
+#ch04::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+    background:
+        linear-gradient(to bottom, var(--color-third) 0%, rgba(11, 49, 78, 0) 90px),
+        linear-gradient(to top, var(--color-third) 0%, rgba(11, 49, 78, 0) 90px);
+}
+/* aligns everything horizontally into two columns */
+#ch04-content-container {
+    height: 60%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    text-align: justify;
+
+    z-index: 1;
+}
+/* individual column style */
+.ch04-element {
+    max-width: 800px;
+    max-height: 100%;
 }
 
-#ch04-text-container {
-    padding: 0 5%;
+/* #region water background */
+
+/*
+    Water background :
+    - Simulates moving waves underwater
+    - Target of GSAP animation (idle : keeps playing even if the user does nothing)
+    - Multiple circular gradients to highlight rays of light coming from above
+    - Using SRGB to blend colors more smoothly 
+    - Using a filter to smooth even more the circular gradients and to boost the colors a little bit 
+    - Using brightness() to darken the gradients a little bit to simulate less light coming in
+*/
+#ch04-water-bg {
+    position: absolute;
+
+    inset: -25%;
+
+    z-index: 0;
+
+    pointer-events: none;
+
+    background-color: var(--water-bg-base-mid);
+    background-image:
+        radial-gradient(ellipse 36% 18% at 22% 26%,
+            color-mix(in srgb, var(--water-bg-core) 78%, transparent) 0%,
+            color-mix(in srgb, var(--water-bg-bright) 25%, transparent) 45%,
+            color-mix(in srgb, var(--water-bg-bright) 0%, transparent) 72%),
+        radial-gradient(ellipse 42% 20% at 74% 32%,
+            color-mix(in srgb, var(--water-bg-bright) 72%, transparent) 0%,
+            color-mix(in srgb, var(--water-bg-mid) 22%, transparent) 48%,
+            color-mix(in srgb, var(--water-bg-mid) 0%, transparent) 74%),
+        radial-gradient(ellipse 48% 24% at 48% 68%,
+            color-mix(in srgb, var(--water-bg-core) 75%, transparent) 0%,
+            color-mix(in srgb, var(--water-bg-primary, var(--water-bg-bright)) 24%, transparent) 46%,
+            color-mix(in srgb, var(--water-bg-bright) 0%, transparent) 72%),
+        radial-gradient(ellipse 30% 16% at 82% 76%,
+            color-mix(in srgb, var(--water-bg-bright) 65%, transparent) 0%,
+            color-mix(in srgb, var(--water-bg-bright) 0%, transparent) 70%),
+        radial-gradient(ellipse 32% 16% at 18% 78%,
+            color-mix(in srgb, var(--water-bg-mid) 60%, transparent) 0%,
+            color-mix(in srgb, var(--water-bg-mid) 0%, transparent) 70%),
+        linear-gradient(155deg,
+            var(--water-bg-base-mid) 0%,
+            var(--water-bg-base-light) 50%,
+            var(--water-bg-base-dark) 100%);
+    /* Added a brightness filter to make it look like the water is deeper */
+    filter: blur(7px) contrast(1.32) brightness(0.6);
 }
 
-#ch04-cleaner-img {
-    max-width: 400px;
-    transform-origin: 50% 50%;
-    display: block;
-}
+/* #endregion */
 
-#ch04-object-img {
-    max-width: 400px;
-    transform-origin: 50% 50%;
-    display: block;
-}
+/* #region text areas */
 
+/* Title styles */
 #ch04-title {
-    opacity: 0;
-    transform: translateX(-20px);
+    position: relative;
+    z-index: 5;
+    width: 75%;
 }
 
-#ch04-text01 {
+/* Textbox z-index */ 
+#ch04-textbox {
+    z-index: 5;
+}
+
+/* Text styles (prepped for animations) */
+#ch04-text01, #ch04-text02 {
     opacity: 0;
 }
-#ch04-text02 {
+/* #endregion */
+
+/* #region images */ 
+
+/* Images displayed in flex to center them */
+#ch04-imgbox {
+    width: 50%;
+    max-width: 800px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Centered origin point on cleaner */ 
+#ch04-cleaner-img {
+    transform-origin: 50% 50%;
+    display: block;
+
+    z-index: 2;
+}
+
+/* Centered image and highlight */ 
+#ch03-object {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 1;
+}
+
+/* Centered origin point (prepped for animations) */ 
+#ch04-object-img {
+    transform-origin: 50% 50%;
+    display: block;
+
+    transform: scale(0.5);
+
     opacity: 0;
 }
+
+/* Yellow circle behind filter */
+#ch04-object-highlight {
+    position: absolute;
+
+    background-color: var(--color-secondary);
+
+    width: clamp(180px, 24vw, 320px);
+    aspect-ratio: 1 / 1;
+
+    opacity: 0;
+
+    border-radius: 50%;
+    z-index: 0;
+    
+    transform: scale(0.2);
+    pointer-events: none;
+}
+/* #endregion */

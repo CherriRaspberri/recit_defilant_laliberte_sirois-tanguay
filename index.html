@@ -17,6 +17,7 @@
 
 <body>
     <main id="recit">
+        <!-- #region Vue components - Olivier Laliberte -->
         <!-- Chapter navigation (Vue component) -->
         <div id="chapter-navigation" v-cloak>
             <nav class="chapter-nav shrikhand-regular">
@@ -34,384 +35,30 @@
         </div>
 
         <!-- API widget (Vue component) -->
-        <div class="pool-weather-widget" :class="{ 'is-ready': isGoodPoolWeather }">
+        <div class="pool-weather-widget">
             <!-- Widget image : returns either a ready or waiting image depending on if isGoodPoolWeather is true or false -->
-            <img class="pool-weather-icon" :src="isGoodPoolWeather ? '/img/cleaner-ready.png' : '/img/weather-wait.png'"
-                :alt="isGoodPoolWeather ? 'Pool cleaner ready' : 'Wait to clean pool'" />
+            <img class="pool-weather-icon"
+                :src="isGoodPoolWeather() ? './assets/images/widget_sun.svg' : './assets/images/widget_rain.svg'"
+                :alt="isGoodPoolWeather() ? 'Soleil' : 'Pluie'" />
 
             <!-- Widget information : displays the weather status and other relevant information -->
-            <div class="pool-weather-info">
-                <div v-else>
-                    <p class="pool-weather-cta">
-                        {{ isGoodPoolWeather ? "Va dehors et utilise ton nettoyeur!" : "Attends qu'il fasse plus beau."
-                        }}
-                    </p>
-                    <p class="pool-weather-meta">
-                        {{ Math.round(temperatures) }}°C | {{ rain > 0 ? `Pluie (${rain} mm)` : "Pas de pluie" }}
-                    </p>
-                </div>
+            <div class="pool-weather-info-container" v-cloak>
+                <p class="pool-weather-text contrail-one-regular">
+                    {{ isGoodPoolWeather() ? "Va dehors et utilise ton nettoyeur!" : "Attends qu'il fasse plus beau."
+                    }}
+                </p>
+                <p class="pool-weather-stats contrail-one-regular">
+                    {{ temperature }}°C | {{ rain > 0 ? `Pluie (${rain} mm)` : "Pas de pluie" }}
+                </p>
             </div>
         </div>
 
-        <div id="barre-progression" v-cloak>
+        <div id="barre-progression">
             <div class="progression" :style="{ transform: 'scaleX(' + progress + ')' }"></div>
         </div>
-
-        <section class="chapter" id="ch01">
-            <div class="ch01-text-container" id="ch01-text-container">
-                <div class="title shrikhand-regular" id="ch01-title">
-                    <h2>Chapitre 01 : La création du nettoyeur</h2>
-                </div>
-                <div class="text-box contrail-one-regular" id="ch01-text">
-                    <p id="ch01-p1">
-                        Avant l'invention des robots et aspirateurs automatiques, l'entretien des piscines reposait
-                        entièrement sur le travail manuel et l'huile de coude. On retirait les débris flottants à
-                        l'aide
-                        d'épuisettes à long manche, puis on frottait les parois et le fond avec des brosses
-                        manuelles
-                        pour décoller les algues avant de siphonner les saletés par gravité avec un simple tuyau
-                        d'arrosage.
-                    </p>
-
-                    <p id="ch01-p2">
-                        À une époque où la technologie n'avait pas encore tout automatisé, chacun était fier d'entretenir son bassin soi-même, transformant cette corvée en un rituel estival simple et gratifiant. Le week-end venu, on s'attelait à cette tâche avec soin sous le soleil, partageant ce moment en famille au bord de l'eau claire.
-                    </p>
-
-                    <p id="ch01-p3">
-                        Personne n'imaginait alors qu'un appareil autonome pourrait un jour prendre le relais.
-                        Jusqu'à
-                        ce
-                        que des ingénieurs décident de transformer l'entretien des piscines en un processus
-                        entièrement
-                        automatique. C'est ainsi que sont nés les premiers robots nettoyeurs, capables de parcourir
-                        le
-                        fond
-                        et les parois du bassin sans la moindre intervention humaine.
-                    </p>
-                </div>
-            </div>
-
-            <img src="assets/images/ch-01/tv_sans_fond.webp" alt="Télévision" class="tv" id="tv"></img>
-
-            <div class="images_ch1">
-                <div class="ecran-noir-tv"></div>
-                <img src="assets/images/ch-01/avant.webp" alt="Nettoyeur de piscine" class="piscine" id="piscine"></img>
-                <img src="assets/images/ch-01/homme_content.webp" alt="Homme heureux" class="homme" id="homme"></img>
-                <img src="assets/images/ch-01/nettoyeur_sans_fond.webp" alt="Nettoyeur automatique" class="nettoyeur"
-                    id="nettoyeur"></img>
-            </div>
-        </section>
-
-        <!-- 
-        Chapter 02 :
-        Pool cleaning animation. The cleaner moves from left to right, 
-        leaving a trail of cleaned water behind it. In the trail, images of 
-        the evolution of the cleaner are displayed, showing how it has changed 
-        over time.
-        
-        Animations :
-        *with scroll*
-        - The cleaner moves from left to right across the pool.
-        - The trail of cleaned water is revealed as the cleaner moves.
-        - Images of the cleaner's evolution fade in and out along the trail, showing how it has changed over time.
-        - The text box displays information about the cleaner's evolution, with each image corresponding to a specific point in time.
-        - The textbox fades in and out to display different texts.
-
-        *idle*
-        - Water movement animation in the pool.
-        -->
-        <section class="chapter" id="ch02">
-            <!-- Contains title and text -->
-            <div id="ch02-text-container">
-                <!-- Title -->
-                <div class="title shrikhand-regular">
-                    <h2 id="ch02-title">Chapitre 02 : L'évolution du nettoyeur</h2>
-                </div>
-                <!-- Text box -->
-                <div class="text-box contrail-one-regular" id="ch02-textbox">
-                    <p id="ch02-text01">
-                        Les débuts hydrauliques (1970-1980) : Branchés sur la filtration, ils se déplaçaient de
-                        façon
-                        aléatoire grâce à la force de la pompe pour automatiser le nettoyage de base.
-                    </p>
-
-                    <p id="ch02-text02">
-                        L'ère électrique (1990-2000) : Dotés de moteurs autonomes et de filtres intégrés, ils
-                        s'affranchissent du système de la maison et gagnent en efficacité.
-                    </p>
-
-                    <p id="ch02-text03">
-                        L'intelligence moderne (Aujourd'hui) : Équipés de gyroscopes, de puces de cartographie et de
-                        commandes par application mobile pour un nettoyage intelligent et sur mesure.
-                    </p>
-                </div>
-            </div>
-
-            <!-- Contains the pool, cleaner, and trail -->
-            <div id="pool-container">
-                <!-- Pool ripples -->
-                <div id="water-layer">
-                    <div class="wave wave-front"></div>
-                    <div class="reflections"></div>
-                </div>
-
-                <!-- Cleaner + clean trail -->
-                <div id="clean-trail"></div>
-                <div id="cleaner">
-                    <img src="./assets/images/temp/OL_nettoyeur_vue_dessus.png" alt="Cleaner" id="cleaner-img">
-                </div>
-
-                <!-- Pool details -->
-                <img src="./assets/images/ch-02/temp_pool_drain.png" alt="Drainer" id="drainer-img">
-            </div>
-        </section>
-
-        <!--
-        Chapter 03 : 
-        Cleaner animation. The cleaner shakes, makes its broom pop out, and moves on the screen to its proper place. The broom moves to its proper place with a drag animation. 
-
-        Animations :
-        *with scroll*
-        - The cleaner shakes to indicate that something is coming.
-        - The cleaner squishes while the broom pops out.
-        - The cleaner moves to the left to make space for the broom to come out of it.
-
-        - The broom comes out of the cleaner.
-        - The broom moves to its proper place with a drag animation.
-
-        *idle*
-        - Background water movement animation.
-        -->
-        <section class="chapter" id="ch03">
-            <!-- Water background -->
-            <div id="ch03-water-bg" aria-hidden="true"></div>
-
-            <!-- Title -->
-            <div class="title shrikhand-regular" id="ch03-title">
-                <h2>Chapitre 03 : <br> Les composantes du nettoyeur - le balai</h2>
-            </div>
-            <!-- 
-                Ch03 content container : 2 columns 
-                - Left column : text box 1 with cleaner
-                - Right column : text box 2 with broom
-            -->
-            <div id="ch03-content-container">
-                <!-- Column 01 -->
-                <div class="text-box contrail-one-regular ch03-element" id="ch03-textbox-01">
-                    <p id="ch03-text01">
-                        Le rôle du balai est de décoller mécaniquement les saletés incrustées, les algues et le
-                        biofilm
-                        collés sur les parois et le fond du bassin. En tournant à l'aide de turbines internes ou de
-                        moteurs
-                        électriques, elle agit comme un balai actif qui libère les impuretés pour qu'elles puissent
-                        être
-                        immédiatement capturées par le flux d'aspiration.
-                    </p>
-
-                    <div class="cleaner">
-                        <img src="./assets/images/temp/OL_nettoyeur_vue_trois_quart.png" alt="Cleaner"
-                            id="ch03-cleaner-img">
-                    </div>
-                </div>
-
-                <!-- Column 02 -->
-                <div class="text-box contrail-one-regular ch03-element" id="ch03-textbox-02">
-                    <div class="object" id="ch03-object">
-                        <!-- Object highlight : yellow circle behind to show off the broom-->
-                        <div id="ch03-object-highlight"></div>
-                        <img src="./assets/images/temp/OL_piece_01.png" alt="Broom" id="ch03-object-img">
-                    </div>
-
-                    <p id="ch03-text02">
-                        Généralement fabriquée par injection plastique, la brosse ronde est constituée d'un moyeu
-                        central
-                        en
-                        polypropylène robuste sur lequel sont surmoulées des lamelles ou des poils souples en
-                        caoutchouc
-                        synthétique (comme le PVC ou le nitrile). Les ingénieurs conçoivent ces picots selon des
-                        angles
-                        hélicoïdaux précis pour optimiser l'adhérence au revêtement de la piscine et canaliser les
-                        débris
-                        vers l'orifice d'aspiration central du robot.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!--
-        Chapter 04 : 
-        -->
-        <section class="chapter" id="ch04">
-            <div id="ch04-text-container">
-                <div class="title shrikhand-regular" id="ch04-title">
-                    <h2>Chapitre 04 : <br> Les composantes du nettoyeur - le filtre</h2>
-                </div>
-                <div class="text-box contrail-one-regular" id="ch04-textbox">
-                    <p id="ch04-text01">
-                        Le filtre agit comme le poumon du système de nettoyage. L'eau aspirée traverse les
-                        micropores du
-                        filtre (souvent de l'ordre de 20 à 100 microns), ce qui permet de retenir efficacement le
-                        sable,
-                        les
-                        poussières, les feuilles broyées et les fines particules en suspension, rejetant ainsi une
-                        eau
-                        claire et purifiée dans le bassin.
-                    </p>
-
-                    <p id="ch04-text02">
-                        Le boîtier ou la cartouche filtrante est conçu à partir de polymères thermoplastiques
-                        renforcés
-                        pour
-                        résister à la pression constante et aux traitements chimiques de l'eau (chlore, brome).
-                        L'élément
-                        filtrant proprement dit utilise des membranes plissées en polyester ou en polypropylène non
-                        tissé.
-                        Ces plis sont espacés millimétriquement pour maximiser la surface de filtration sans
-                        restreindre
-                        le
-                        débit d'eau.
-                    </p>
-                </div>
-            </div>
-
-            <div class="img-container">
-                <div class="cleaner">
-                    <img src="./assets/images/temp/OL_nettoyeur_vue_trois_quart.png" alt="Cleaner"
-                        id="ch04-cleaner-img">
-                </div>
-                <div class="object" id="ch04-object">
-                    <img src="./assets/images/temp/OL_piece_02.webp" alt="Broom" id="ch04-object-img">
-                </div>
-                <div class="treadmill"></div>
-            </div>
-        </section>
-
-        <!--
-        Chapter 05 : 
-        -->
-        <section class="chapter" id="ch05">
-            <div id="ch05-text-container">
-                <div class="title shrikhand-regular" id="ch05-title">
-                    <h2>Chapitre 05 : <br> Les composantes du nettoyeur - le tube</h2>
-                </div>
-                <div class="text-box contrail-one-regular" id="ch05-textbox">
-                    <p id="ch05-text01">
-                        Le tube connecté au filtre sert de conduit de transport étanche. Pour les nettoyeurs
-                        hydrauliques
-                        reliés à la filtration de la piscine, il achemine la saleté et l'eau pompée directement vers
-                        le
-                        système de filtration principal. Sur certains modèles, il guide également le mouvement du
-                        robot
-                        en
-                        lui permettant de se déplacer librement dans toutes les zones du bassin sans entrave.
-                    </p>
-
-                    <p id="ch05-text02">
-                        Extrudé à partir de polyéthylène ou d'éthylène-acétate de vinyle (EVA), le tuyau flexible
-                        est
-                        conçu
-                        avec une structure annelée. Cette alternance de sections rigides et de zones souples lui
-                        confère
-                        à
-                        la fois une haute résistance à l'écrasement, une grande flexibilité pour éviter les nœuds,
-                        et
-                        une
-                        flottabilité neutre ou une résistance accrue aux UV selon qu'il s'agit d'un robot
-                        hydraulique ou
-                        électrique.
-                    </p>
-                </div>
-            </div>
-
-            <div class="img-container" id="ch05-img-container">
-                <div class="cleaner">
-                    <img src="./assets/images/temp/OL_nettoyeur_vue_trois_quart.png" alt="Cleaner"
-                        id="ch05-cleaner-img">
-                </div>
-                <div class="object" id="ch05-object">
-                </div>
-                <div class="tube"></div>
-            </div>
-        </section>
-
-        <section class="chapter" id="ch06">
-            <div class="ch06-text-container" id="ch06-text-container">
-                <div class="title shrikhand-regular" id="ch06-title">
-                    <h2>Chapitre 06 : Les problèmes</h2>
-                </div>
-                <div class="text-box contrail-one-regular" id="ch06-text">
-
-                    <p id="ch06-p1">Depuis l’arrivée des nettoyeurs automatiques sur le marché, les ventes de
-                        manches
-                        télescopiques et d'épuisettes manuelles ont chuté de façon spectaculaire. Face à la rapidité
-                        et
-                        au confort de ces nouveaux robots, les consommateurs ont massivement délaissé l'équipement
-                        traditionnel, plongeant l'industrie de l'entretien manuel dans une crise sans précédent.</p>
-                    <p id="ch06-p2">Devant l'ampleur de la polémique et la grogne des fabricants d'outils
-                        traditionnels,
-                        les représentants des nettoyeurs automatiques ont organisé une conférence de presse
-                        officielle
-                        pour se défendre. Ils y ont affirmé que leur invention ne visait pas à détruire un
-                        savoir-faire,
-                        mais simplement à libérer les propriétaires de piscines d'une corvée épuisante.</p>
-                </div>
-            </div>
-
-            <div class="images_ch6">
-                <h2 class="gros-mais">MAIS</h2>
-                <img src="assets/images/ch-06/diagramme.webp" alt="Diagramme descend vers le bas" class="diagramme"
-                    id="diagramme">
-                <img src="assets/images/ch-06/conseil_sans_fond.webp"
-                    alt="Conseil de personne avec des têtes de nettoyeurs" class="conseil" id="conseil">
-            </div>
-        </section>
-
-        <section class="chapter" id="ch07">
-            <div class="ch07-text-container" id="ch07-text-container">
-                <div class="title shrikhand-regular" id="ch07-title">
-                    <h2>Chapitre 07 : Les solutions</h2>
-                </div>
-                <div class="text-box contrail-one-regular" id="ch07-text">
-
-                    <p id="ch07-p1">
-                        Pour apaiser les tensions grandissantes entre les partisans de l'entretien manuel et les
-                        défenseurs des robots, plusieurs rencontres de conseil ont été organisées des deux côtés.
-                        Ces
-                        discussions diplomatiques avaient un objectif clair : calmer le jeu et éviter une rupture
-                        totale
-                        dans l'industrie du nettoyage de piscines.
-                    </p>
-
-                    <p id="ch07-p2">
-                        Après de longues négociations, le clan des manches télescopiques et celui des nettoyeurs
-                        automatiques ont finalement trouvé un terrain d'entente. Chacun a reconnu l'utilité de
-                        l'autre :
-                        l'automatisation pour le nettoyage quotidien du fond, et les outils manuels pour les
-                        finitions
-                        précises et les recoins difficiles d'accès.
-                    </p>
-
-                    <p id="ch07-p3">
-                        Cette trêve semble ramener le calme autour des bassins, mais doit-on tout de même avoir peur
-                        pour la suite ? Avec des technologies toujours plus autonomes et intelligentes, l'équilibre
-                        entre l'humain et la machine reste fragile.
-                    </p>
-                </div>
-
-            </div>
-            <div class="images_ch7">
-                <img src="assets/images/ch-07/rencontre_01_sans_fond.webp" alt="Conseil de personne qui discute" class="rencontre"
-                    id="rencontre">
-                    <img src="assets/images/ch-07/rencontre_02_sans_fond.webp" alt="Conseil de personne qui discute" class="rencontre2"
-                    id="rencontre2">
-                <img src="assets/images/ch-07/acoord_sans_fond.webp" alt="Deux personnage ce serre la main" class="solution"
-                    id="solution">
-                <img src="assets/images/ch-07/point-dinterrogation.webp" alt="Point d'interrogation"
-                    class="point-dinterrogation" id="point-dinterrogation">
-            </div>
-        </section>
     </main>
 
+    <!-- #region JS imports -->
     <!-- GSAP + ScrollTrigger + extensions imports : animations -->
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
@@ -424,6 +71,7 @@
     <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js"></script>
     <!-- Local JavaScript imports : main.js will import every other JavaScript file -->
     <script type="module" src="js/main.js"></script>
+    <!-- #endregion -->
 </body>
 
 </html>

@@ -15,8 +15,12 @@
 
 /* #region text areas */
 
-#ch02-text-container {
-    padding: 0 5%;
+#ch02-content-container {
+    width: 100%;
+}
+
+#ch02-title {
+    margin-left: 5%;
 }
 
 /*
@@ -24,11 +28,13 @@
     - displays p evenly in a row
 */
 #ch02-textbox {
-    width: 100%;
+    width: 70%;
     max-width: none;
 
+    padding-left: 5%;
+
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
 }
 
 /*
