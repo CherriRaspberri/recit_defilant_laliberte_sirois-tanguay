@@ -99,7 +99,7 @@
 #ch01-p2,
 #ch01-p3 {
   color: #101010;
-  font-size: 2.1rem;
+  font-size: 2.5rem;
   line-height: 1.35;
   width: 100%;
   max-width: 100%;
@@ -113,7 +113,7 @@
   left: 0;
 }
 
-/* VERSION MOBILE (max-width: 1920px)*/
+/* VERSION MOBILE (max-width: 1910px)*/
 
 @media (max-width: 1910px) {
   #ch01-text-container {
@@ -151,7 +151,6 @@
     line-height: 1.4;
   }
 
-  /* Télévision centrée dès qu'on descend de la vue 4K/grand bureau */
   #tv {
     top: 72%;
     left: 47%;
