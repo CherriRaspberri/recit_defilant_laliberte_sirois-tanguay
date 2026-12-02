@@ -122,7 +122,8 @@ function createWeatherWidget(temp, rain) {
 async function init(){
     // Weather widget creation
     await showWeather();
-    console.log(`Temp : ${temperatures} | Rain : ${rain}mm`);
     createWeatherWidget(temperatures, rain);
+
+    // Chapters creation
 }
 init();
