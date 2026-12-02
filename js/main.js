@@ -130,7 +130,34 @@ async function loadChapters() {
 }
 
 function createChapter(chapter) {
-    
+    // GENERAL :
+    // 1. dont forget to add "chapter" class to objects
+    // 2. when "fond-eau" is true, add water bg + its id (calculated automatically from ch{id}-water-bg)
+    // 3. dont forget to add title classes to titles (title + shrikhand-regular)
+
+    // BLOCKS (use foreach) :
+
+    // if content-container, add its ID
+
+    // if textbox (div) : 
+    // - add its ID 
+    // - add its classes (use foreach)
+    // - add its text (p + ID ("ids-texte") (use foreach for both))
+    // - add its medias (div + img inside if "has-container" == true)
+    // - reverse image and text with "image-inverse" bool (text first, then img if false)
+
+    // if imgbox :
+    // - add its ID
+    // - add its classes
+    // - add its medias (div + img inside if "has-container" == true)
+
+    // if pool-container :
+    // - add its ID
+    // - Check its contents :
+    //    - if content is div : 
+    //       - check if it is a container, if it is, add its sub-content (divs). If not, just add its ID
+    //    - if content is img, add its media (div + img inside if "has-container" == true)
+
 }
 
 // #endregion

@@ -15,9 +15,13 @@
 
 /* #region text areas */
 
-#ch02-text-container {
+#ch02-content-container {
     width: 75%;
     padding: 0 5%;
+}
+
+#ch02-title {
+    margin-left: 5%;
 }
 
 /*
