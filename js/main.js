@@ -13,6 +13,7 @@ import "./chapitres/ch-07.js";
 import { createNavigation } from "./navigation.js";
 import { createProgressBar } from "./navigation.js";
 
+// #region Vue implementation 
 // Vue component implementation - Progress bar - Cédric Sirois-Tanguay - 2026
 window.nav = createProgressBar();
 
@@ -117,6 +118,22 @@ function createWeatherWidget(temp, rain) {
     }).mount(".pool-weather-widget");
 
 }
+// #endregion 
+
+// #region Chapter creation
+
+// Loads chapters contents from json file
+async function loadChapters() {
+    const response = await fetch("../data/data.json");
+    const chaptersList = response.json();
+    return chaptersList;
+}
+
+function createChapter(chapter) {
+    
+}
+
+// #endregion
 
 // Init : used to initialize everything made with async functions
 async function init(){
@@ -125,5 +142,10 @@ async function init(){
     createWeatherWidget(temperatures, rain);
 
     // Chapters creation
+    const chapters = await loadChapters();
+
+    chapters.forEach((chapter) => {
+        console.log(chapter);
+    });
 }
 init();

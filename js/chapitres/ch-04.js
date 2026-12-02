@@ -15,7 +15,6 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
     let restingTop = rect.top - currentY;
     // Distance needed so the bottom of the cleaner sits 40px above the top of the window
     let topOfScreen = -(restingTop + rect.height + 40);
-    console.log("Screen top coords : " + topOfScreen);
 
     // Animation setup for the cleaner
     gsap.set(cleaner, {
