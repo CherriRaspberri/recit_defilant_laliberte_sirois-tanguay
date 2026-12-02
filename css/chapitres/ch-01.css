@@ -1,8 +1,8 @@
 #ch01 {
   background-color: #483B37;
   position: relative;
-  width: 100%;       
-  min-height: 100vh;  
+  width: 100%;
+  min-height: 100vh;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -14,11 +14,12 @@
   top: 60%;
   left: 72%;
   transform: translate(-50%, -50%);
-  width: 70vw;        
-  max-width: none;    
-  height: 90vh;       
-  object-fit: contain; 
-  z-index: 3;         /* Place la télévision au-dessus des autres éléments */
+  width: 70vw;
+  max-width: none;
+  height: 90vh;
+  object-fit: contain;
+  z-index: 3;
+  /* Place la télévision au-dessus des autres éléments */
 }
 
 /* Fond noir de la télévision */
@@ -30,30 +31,33 @@
   width: 30vw;
   height: 48vh;
   background-color: #111111;
-  border-radius: 20px;     /* Arrondit légèrement les coins pour suivre le cadre de la télé */
+  border-radius: 20px;
+  /* Arrondit légèrement les coins pour suivre le cadre de la télé */
   z-index: 0;
 }
 
 #piscine {
   position: absolute;
-  top: 55%;          
-  left: 70%;         
+  top: 54%;
+  left: 70%;
   transform: translate(-50%, -50%);
-  width: 30vw;       /* Élargit légèrement pour toucher les bords gauche et droit */
-  height: 44vh;      
-  object-fit: cover; 
-  z-index: 2;        /* Reste bien derrière le cadre de la télévision */
+  width: 30vw;
+  height: 50vh;
+  object-fit: cover;
+  z-index: 2;
+  /* Reste bien derrière le cadre de la télévision */
 }
 
 #homme {
   position: absolute;
-  top: 52%;          /* Remonte l'image pour combler l'espace vide en haut */
-  left: 70%;         /* Garde l'alignement horizontal centré dans le tube */
+  top: 52%;
+  left: 70%;
   transform: translate(-50%, -50%);
-  width: 30vw;       /* Élargit légèrement pour toucher les bords gauche et droit */
-  height: 50vh;      /* Agrandit en hauteur pour remplir tout l'écran noir */
-  object-fit: cover; 
-  z-index: 1;        /* Reste bien derrière le cadre de la télévision */
+  width: 30vw;
+  height: 50vh;
+  object-fit: cover;
+  z-index: 1;
+  /* Reste bien derrière le cadre de la télévision */
 }
 
 #nettoyeur {
@@ -61,10 +65,12 @@
   top: 52%;
   left: 70%;
   transform: translate(-50%, -50%);
-  width: 30vw;          
-  height: auto;          /* Garde les proportions de l'image sans la couper */
-  object-fit: contain;   /* Affiche l'image en entier sans la rogner */
-  z-index: 0;            
+  width: 30vw;
+  height: auto;
+  /* Garde les proportions de l'image sans la couper */
+  object-fit: contain;
+  /* Affiche l'image en entier sans la rogner */
+  z-index: 0;
 }
 
 #ch01-text-container {
@@ -107,7 +113,68 @@
   left: 0;
 }
 
-/* Mobile & Tablette */
+/* VERSION MOBILE (max-width: 1920px)*/
+
+@media (max-width: 1910px) {
+  #ch01-text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 3.5vh 12% 0 5%;
+  }
+
+  #ch01-title {
+    transform: none;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 2vh;
+  }
+
+  #ch01-title h2 {
+    font-size: 2.7rem;
+    line-height: 1.15;
+  }
+
+  #ch01-text {
+    width: 100%;
+    max-width: 680px;
+    min-height: 200px;
+    margin: 0 auto;
+  }
+
+  #ch01-p1,
+  #ch01-p2,
+  #ch01-p3 {
+    text-align: center;
+    font-size: 1.54rem;
+    line-height: 1.4;
+  }
+
+  /* Télévision centrée dès qu'on descend de la vue 4K/grand bureau */
+  #tv {
+    top: 72%;
+    left: 47%;
+    width: 72vw;
+    max-width: none;
+    height: auto;
+  }
+
+  /* Écran noir, piscine, homme et nettoyeur réduits et soudés au centre */
+  .ecran-noir-tv,
+  #piscine,
+  #homme,
+  #nettoyeur {
+    top: calc(73% - 4.8vw); /*Pour les faire suivre une taille écrans différent */
+    left: 45%;
+    width: 33vw;
+    height: 27vw;
+    max-height: none;
+    border-radius: 12px;
+  }
+}
+
+/* VERSION MOBILE (max-width: 1600px)*/
 
 @media (max-width: 1600px) {
   #ch01-text-container {
@@ -141,29 +208,75 @@
   #ch01-p2,
   #ch01-p3 {
     text-align: center;
-    font-size: 1.45rem;
+    font-size: 1.7rem;
     line-height: 1.4;
   }
 
-  /* Télévision légèrement décalée à gauche pour centrer la vitre */
+  /* La télévision bascule au centre uniquement sous 1600px */
   #tv {
-    top: 70%;
+    top: 72%;
     left: 47%;
     width: 72vw;
     max-width: none;
     height: auto;
   }
 
-  /* Écran noir et images calés exactement sur le même left (47%) */
+  /* Écran noir et images calés au centre */
   .ecran-noir-tv,
   #piscine,
   #homme,
   #nettoyeur {
-    top: 67%;
-    left: 47%;
-    width: 46vw;
-    height: 31vw;
+    top: calc(72% - 4.8vw);
+    left: 45.2%;
+    width: 33vw;
+    height: 27vw;
     max-height: none;
-    border-radius: 14px;
+    border-radius: 12px;
   }
 }
+
+/*VERSION MOBILE CELLULAIRE (max-width: 600px)*/
+@media (max-width: 450px) {
+  #ch01 #ch01-text-container {
+    padding: 3vh 18% 0 5%; /* Dégage bien le texte des pastilles 01-07 à droite */
+  }
+
+  #ch01 #ch01-title h2 {
+    font-size: 1.75rem;
+    line-height: 1.15;
+  }
+
+  #ch01 #ch01-text {
+    min-height: 250px;
+  }
+
+  #ch01 #ch01-p1,
+  #ch01 #ch01-p2,
+  #ch01 #ch01-p3 {
+    font-size: 1.05rem;
+    line-height: 1.32;
+  }
+
+  /* Télévision positionnée dans le bas de l'écran */
+  #ch01 #tv {
+    top: 76%;
+    left: 44%;
+    width: 78vw;
+    max-width: none;
+    height: auto;
+  }
+
+  /* Écran noir et images calés pile dans la vitre de la télé */
+  #ch01 .ecran-noir-tv,
+  #ch01 #piscine,
+  #ch01 #homme,
+  #ch01 #nettoyeur {
+    top: calc(76% - 4.5vw);
+    left: 38.5%;
+    width: 39vw;
+    height: 31vw;
+    max-height: none;
+    border-radius: 8px;
+  }
+}
+
