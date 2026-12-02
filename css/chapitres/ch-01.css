@@ -21,13 +21,26 @@
   z-index: 3;         /* Place la télévision au-dessus des autres éléments */
 }
 
+/* Fond noir de la télévision */
+.ecran-noir-tv {
+  position: absolute;
+  top: 53%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+  width: 30vw;
+  height: 48vh;
+  background-color: #111111;
+  border-radius: 20px;     /* Arrondit légèrement les coins pour suivre le cadre de la télé */
+  z-index: 0;
+}
+
 #piscine {
   position: absolute;
-  top: 52%;          
+  top: 55%;          
   left: 70%;         
   transform: translate(-50%, -50%);
   width: 30vw;       /* Élargit légèrement pour toucher les bords gauche et droit */
-  height: 50vh;      
+  height: 44vh;      
   object-fit: cover; 
   z-index: 2;        /* Reste bien derrière le cadre de la télévision */
 }
@@ -80,7 +93,7 @@
 #ch01-p2,
 #ch01-p3 {
   color: #101010;
-  font-size: 1.7rem;
+  font-size: 2.1rem;
   line-height: 1.35;
   width: 100%;
   max-width: 100%;
@@ -92,4 +105,65 @@
   position: absolute;
   top: 0;
   left: 0;
+}
+
+/* Mobile & Tablette */
+
+@media (max-width: 1600px) {
+  #ch01-text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 3.5vh 12% 0 5%;
+  }
+
+  #ch01-title {
+    transform: none;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 2vh;
+  }
+
+  #ch01-title h2 {
+    font-size: 2.7rem;
+    line-height: 1.15;
+  }
+
+  #ch01-text {
+    width: 100%;
+    max-width: 680px;
+    min-height: 200px;
+    margin: 0 auto;
+  }
+
+  #ch01-p1,
+  #ch01-p2,
+  #ch01-p3 {
+    text-align: center;
+    font-size: 1.45rem;
+    line-height: 1.4;
+  }
+
+  /* Télévision légèrement décalée à gauche pour centrer la vitre */
+  #tv {
+    top: 70%;
+    left: 47%;
+    width: 72vw;
+    max-width: none;
+    height: auto;
+  }
+
+  /* Écran noir et images calés exactement sur le même left (47%) */
+  .ecran-noir-tv,
+  #piscine,
+  #homme,
+  #nettoyeur {
+    top: 67%;
+    left: 47%;
+    width: 46vw;
+    height: 31vw;
+    max-height: none;
+    border-radius: 14px;
+  }
 }

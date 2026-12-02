@@ -40,7 +40,7 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Chapitres 2 - 3 - 4 - 5 | Olivier | Contenu, intégration, animations |
 | Média animable (nettoyeur + pièces) : Image en calques | Olivier | Préparation et intégration |
 | Média animable (Piscine) : Image en calques | Olivier | Préparation et intégration |
-| Composant Vue : navigateur de chapitres | Cédric | |
+| Composant Vue : navigateur de chapitres | Cédric : Barre de progression | Olivier : Navigation |
 | *Fetch* externe et dataviz | Olivier | |
 | Chargement des chapitres (JSON) | Cédric | |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
