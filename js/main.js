@@ -2,20 +2,18 @@
 gsap.registerPlugin(ScrollTrigger, SplitText, CustomEase, CustomWiggle);
 
 // Local JS files imports
-import "./chapitres/ch-01.js";
-import "./chapitres/ch-02.js";
-import "./chapitres/ch-03.js";
-import "./chapitres/ch-04.js";
-import "./chapitres/ch-05.js";
-import "./chapitres/ch-06.js";
-import "./chapitres/ch-07.js";
+import * as ch01 from "./chapitres/ch-01.js";
+import * as ch02 from "./chapitres/ch-02.js";
+import * as ch03 from "./chapitres/ch-03.js";
+import * as ch04 from "./chapitres/ch-04.js";
+import * as ch05 from "./chapitres/ch-05.js";
+import * as ch06 from "./chapitres/ch-06.js";
+import * as ch07 from "./chapitres/ch-07.js";
 
 import { createNavigation } from "./navigation.js";
 import { createProgressBar } from "./navigation.js";
 
 // #region Vue implementation 
-// Vue component implementation - Progress bar - Cédric Sirois-Tanguay - 2026
-window.nav = createProgressBar();
 
 //---
 // Vue component implementation - Navigation bar - Olivier Laliberté - 2026
@@ -27,8 +25,6 @@ const chaptersList = document.querySelectorAll(".chapter");
 const chaptersArray = Array.from(chaptersList).map((section) => ({
     id: section.id
 }));
-// Adds the nav bar in the project
-window.nav = createNavigation(chaptersArray);
 
 //---
 // API fetch and implementation - Olivier Laliberté - 2026
@@ -121,7 +117,8 @@ function createWeatherWidget(temp, rain) {
 // #endregion 
 
 // #region Chapter creation
-
+// 
+const chapterModules = [ ch01, ch02, ch03, ch04, ch05, ch06, ch07 ];
 // Loads chapters contents from json file
 async function loadChapters() {
     const response = await fetch("../data/data.json");
@@ -129,51 +126,62 @@ async function loadChapters() {
     return chaptersList;
 }
 
-function createChapter(chapter) {
-    // GENERAL :
-    // 1. dont forget to add "chapter" class to objects
-    // 2. when "fond-eau" is true, add water bg + its id (calculated automatically from ch{id}-water-bg)
-    // 3. dont forget to add title classes to titles (title + shrikhand-regular)
+// Returns a section with its content container. Chapter specific function "createMedia()" is called to insert elements inside the chapter.
+function createChapter(chapter, chapterModule) {
+    // Checks if JSON object has a water background. If so, structure change to implement water bg
+    if (chapter.contenu.fond_eau) {
+        return `
+        <section class="chapter" id="${chapter.id}">
+            <div id="${chapter.id}-water-bg"></div>
+            <div class="title shrikhand-regular" id="${chapter.id}-title">
+                <h2>${chapter.titre}</h2>
+            </div>
+            ${chapterModule.createMedia(chapter)}
+        </section>
+        `;
+    }
 
-    // BLOCKS (use foreach) :
-
-    // if content-container, add its ID
-
-    // if textbox (div) : 
-    // - add its ID 
-    // - add its classes (use foreach)
-    // - add its text (p + ID ("ids-texte") (use foreach for both))
-    // - add its medias (div + img inside if "has-container" == true)
-    // - reverse image and text with "image-inverse" bool (text first, then img if false)
-
-    // if imgbox :
-    // - add its ID
-    // - add its classes
-    // - add its medias (div + img inside if "has-container" == true)
-
-    // if pool-container :
-    // - add its ID
-    // - Check its contents :
-    //    - if content is div : 
-    //       - check if it is a container, if it is, add its sub-content (divs). If not, just add its ID
-    //    - if content is img, add its media (div + img inside if "has-container" == true)
-
+    // If JSON object does not have a water bg, implement normal structure
+    return `
+        <section class="chapter" id="${chapter.id}">
+            <div class="title shrikhand-regular" id="${chapter.id}-title">
+                <h2>${chapter.titre}</h2>
+            </div>
+            ${chapterModule.createMedia(chapter)}
+        </section>
+    `;
 }
 
 // #endregion
 
 // Init : used to initialize everything made with async functions
-async function init(){
+async function init() {
+    // Fetches chapters from JSON file
+    const chapters = await loadChapters();
+    // Fetches DOM element recit 
+    const recit = document.getElementById("recit");
+    // Adds every chapter in the recit
+    recit.innerHTML = chapters.map((chapter, index) => {
+        if (chapter.id === "ch02" || chapter.id === "ch03" || chapter.id === "ch04" || chapter.id === "ch05") {
+            return createChapter(chapter, chapterModules[index]);
+        }
+    }).join('');
+
+    // For each chapter, animates it
+    chapters.forEach((chapter) => {
+
+    });
+
     // Weather widget creation
     await showWeather();
     createWeatherWidget(temperatures, rain);
 
-    // Fetches chapters from JSON file
-    const chapters = await loadChapters();
+    // Adds the nav bar in the project
+    window.nav = createNavigation(chaptersArray);
+    // Adds progression bar in the project
+    window.nav = createProgressBar();
 
-    // For each chapter, creates it and places it in the page
-    chapters.forEach((chapter) => {
-        createChapter(chapter);
-    });
+    // Refreshes scrollTriggers 
+    ScrollTrigger.refresh();
 }
 init();

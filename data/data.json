@@ -19,7 +19,7 @@
         "id": "ch02",
         "titre": "Chapitre 02 : L'évolution du nettoyeur",
         "contenu": {
-            "fond-eau": false,
+            "fond_eau": false,
             "blocs": [
                 {
                     "type": "content-container",
@@ -37,13 +37,13 @@
                         "L'ère électrique (1990-2000) : Dotés de moteurs autonomes et de filtres intégrés, ils s'affranchissent du système de la maison et gagnent en efficacité.",
                         "L'intelligence moderne (Aujourd'hui) : Équipés de gyroscopes, de puces de cartographie et de commandes par application mobile pour un nettoyage intelligent et sur mesure."
                     ],
-                    "ids-texte": [
+                    "ids_texte": [
                         "ch02-text01",
                         "ch02-text02",
                         "ch02-text03"
                     ],
                     "medias": [],
-                    "image-inverse": false
+                    "image_inverse": false
                 },
                 {
                     "type": "pool-container",
@@ -52,8 +52,8 @@
                         {
                             "type": "div",
                             "id": "water-layer",
-                            "is-container": true,
-                            "sous-contenu": [
+                            "is_container": true,
+                            "sous_contenu": [
                                 {
                                     "type": "div",
                                     "classes": [
@@ -72,20 +72,20 @@
                         {
                             "type": "div",
                             "id": "clean-trail",
-                            "is-container": false
+                            "is_container": false
                         },
                         {
                             "type": "image",
-                            "has-container": true,
-                            "container-class": "cleaner",
-                            "container-id": "",
+                            "has_container": true,
+                            "container_class": "cleaner",
+                            "container_id": "",
                             "id": "cleaner-img",
                             "src": "./assets/images/temp/OL_nettoyeur_vue_dessus.png",
                             "alt": "ch02-cleaner-img"
                         },
                         {
                             "type": "image",
-                            "has-container": false,
+                            "has_container": false,
                             "id": "drainer-img",
                             "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
                             "alt": "ch02-drainer-img"
@@ -99,7 +99,7 @@
         "id": "ch03",
         "titre": "Chapitre 03 : <br> Les composantes du nettoyeur - le balai",
         "contenu": {
-            "fond-eau": true,
+            "fond_eau": true,
             "blocs": [
                 {
                     "type": "content-container",
@@ -116,21 +116,21 @@
                     "textes": [
                         "Le rôle du balai est de décoller mécaniquement les saletés incrustées, les algues et le biofilm collés sur les parois et le fond du bassin. En tournant à l'aide de turbines internes ou de moteurs électriques, elle agit comme un balai actif qui libère les impuretés pour qu'elles puissent être immédiatement capturées par le flux d'aspiration."
                     ],
-                    "ids-texte": [
+                    "ids_texte": [
                         "ch03-text01"
                     ],
                     "medias": [
                         {
                             "type": "image",
-                            "has-container": true,
-                            "container-class": "cleaner",
-                            "container-id": "",
+                            "has_container": true,
+                            "container_class": "cleaner",
+                            "container_id": "",
                             "id": "ch03-cleaner-img",
                             "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
                             "alt": "ch03-cleaner-img"
                         }
                     ],
-                    "image-inverse": false
+                    "image_inverse": false
                 },
                 {
                     "type": "textbox",
@@ -143,21 +143,21 @@
                     "textes": [
                         "Généralement fabriquée par injection plastique, la brosse ronde est constituée d'un moyeu central en polypropylène robuste sur lequel sont surmoulées des lamelles ou des poils souples en caoutchouc synthétique (comme le PVC ou le nitrile). Les ingénieurs conçoivent ces picots selon des angles hélicoïdaux précis pour optimiser l'adhérence au revêtement de la piscine et canaliser les débris vers l'orifice d'aspiration central du robot."
                     ],
-                    "ids-texte": [
+                    "ids_texte": [
                         "ch03-text02"
                     ],
                     "medias": [
                         {
                             "type": "image",
-                            "has-container": true,
-                            "container-class": "object",
-                            "container-id": "ch03-object",
+                            "has_container": true,
+                            "container_class": "object",
+                            "container_id": "ch03-object",
                             "id": "ch03-object-img",
                             "src": "./assets/images/temp/OL_piece_01.png",
                             "alt": "ch03-broom-img"
                         }
                     ],
-                    "image-inverse": true
+                    "image_inverse": true
                 }
             ]
         }
@@ -166,7 +166,7 @@
         "id": "ch04",
         "titre": "Chapitre 04 : <br> Les composantes du nettoyeur - le filtre",
         "contenu": {
-            "fond-eau": true,
+            "fond_eau": true,
             "blocs": [
                 {
                     "type": "content-container",
@@ -181,18 +181,18 @@
                     "medias": [
                         {
                             "type": "image",
-                            "has-container": true,
-                            "container-class": "object",
-                            "container-id": "ch04-object",
+                            "has_container": true,
+                            "container_class": "object",
+                            "container_id": "ch04-object",
                             "id": "ch04-object-img",
                             "src": "./assets/images/temp/OL_piece_02.png",
                             "alt": "ch04-filter-img"
                         },
                         {
                             "type": "image",
-                            "has-container": true,
-                            "container-class": "cleaner",
-                            "container-id": "",
+                            "has_container": true,
+                            "container_class": "cleaner",
+                            "container_id": "",
                             "id": "ch04-cleaner-img",
                             "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
                             "alt": "ch04-cleaner-img"
@@ -211,12 +211,12 @@
                         "Le filtre agit comme le poumon du système de nettoyage. L'eau aspirée traverse les micropores du filtre (souvent de l'ordre de 20 à 100 microns), ce qui permet de retenir efficacement le sable, les poussières, les feuilles broyées et les fines particules en suspension, rejetant ainsi une eau claire et purifiée dans le bassin.",
                         "Le boîtier ou la cartouche filtrante est conçu à partir de polymères thermoplastiques renforcés pour résister à la pression constante et aux traitements chimiques de l'eau (chlore, brome). L'élément filtrant proprement dit utilise des membranes plissées en polyester ou en polypropylène non tissé. Ces plis sont espacés millimétriquement pour maximiser la surface de filtration sans restreindre le débit d'eau."
                     ],
-                    "ids-texte": [
+                    "ids_texte": [
                         "ch04-text01",
                         "ch04-text02"
                     ],
                     "medias": [],
-                    "image-inverse": false
+                    "image_inverse": false
                 }
             ]
         }
@@ -225,7 +225,7 @@
         "id": "ch05",
         "titre": "Chapitre 05 : les composantes d'un nettoyeur - Partie 03",
         "contenu": {
-            "fond-eau": true,
+            "fond_eau": true,
             "blocs": [
                 {
                     "type": "content-container",
@@ -242,11 +242,11 @@
                     "textes": [
                         "Le tube connecté au filtre sert de conduit de transport étanche. Pour les nettoyeurs hydrauliques reliés à la filtration de la piscine, il achemine la saleté et l'eau pompée directement vers le système de filtration principal. Sur certains modèles, il guide également le mouvement du robot en lui permettant de se déplacer librement dans toutes les zones du bassin sans entrave."
                     ],
-                    "ids-texte": [
+                    "ids_texte": [
                         "ch05-text01"
                     ],
                     "medias": [],
-                    "image-inverse": false
+                    "image_inverse": false
                 },
                 {
                     "type": "imgbox",
@@ -257,18 +257,18 @@
                     "medias": [
                         {
                             "type": "image",
-                            "has-container": true,
-                            "container-class": "cleaner",
-                            "container-id": "",
+                            "has_container": true,
+                            "container_class": "cleaner",
+                            "container_id": "",
                             "id": "ch05-cleaner-img",
                             "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
                             "alt": "ch05-cleaner-img"
                         },
                         {
                             "type": "image",
-                            "has-container": true,
-                            "container-class": "object",
-                            "container-id": "ch05-object",
+                            "has_container": true,
+                            "container_class": "object",
+                            "container_id": "ch05-object",
                             "id": "ch05-tank-img",
                             "src": "./assets/images/temp/OL_filtreur.png",
                             "alt": "ch05-tank-img"
@@ -286,11 +286,11 @@
                     "textes": [
                         "Extrudé à partir de polyéthylène ou d'éthylène-acétate de vinyle (EVA), le tuyau flexible est conçu avec une structure annelée. Cette alternance de sections rigides et de zones souples lui confère à la fois une haute résistance à l'écrasement, une grande flexibilité pour éviter les nœuds, et une flottabilité neutre ou une résistance accrue aux UV selon qu'il s'agit d'un robot hydraulique ou électrique."
                     ],
-                    "ids-texte": [
+                    "ids_texte": [
                         "ch05-text02"
                     ],
                     "medias": [],
-                    "image-inverse": false
+                    "image_inverse": false
                 }
             ]
         }

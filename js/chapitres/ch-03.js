@@ -1,5 +1,9 @@
 // Olivier Laliberte 2026
 
+export function createMedia(chapter) {
+    console.log("ch03 works");
+}
+
 const mm = gsap.matchMedia();
 
 mm.add("(prefers-reduced-motion: no-preference)", () => {

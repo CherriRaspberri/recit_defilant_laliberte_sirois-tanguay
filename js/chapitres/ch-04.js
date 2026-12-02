@@ -1,4 +1,9 @@
 // Olivier Laliberte 2026
+
+export function createMedia(chapter) {
+    console.log("ch04 works");
+}
+
 // Only plays animations if there is no reduced motion preferences
 const mm = gsap.matchMedia();
 
