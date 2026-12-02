@@ -168,11 +168,12 @@ async function init(){
     await showWeather();
     createWeatherWidget(temperatures, rain);
 
-    // Chapters creation
+    // Fetches chapters from JSON file
     const chapters = await loadChapters();
 
+    // For each chapter, creates it and places it in the page
     chapters.forEach((chapter) => {
-        console.log(chapter);
+        createChapter(chapter);
     });
 }
 init();

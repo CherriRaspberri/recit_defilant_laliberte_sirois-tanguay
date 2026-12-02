@@ -224,17 +224,76 @@
     {
         "id": "ch05",
         "titre": "Chapitre 05 : les composantes d'un nettoyeur - Partie 03",
-        "textes": [
-            "Le tube connecté au filtre sert de conduit de transport étanche. Pour les nettoyeurs hydrauliques reliés à la filtration de la piscine, il achemine la saleté et l'eau pompée directement vers le système de filtration principal. Sur certains modèles, il guide également le mouvement du robot en lui permettant de se déplacer librement dans toutes les zones du bassin sans entrave.",
-            "Extrudé à partir de polyéthylène ou d'éthylène-acétate de vinyle (EVA), le tuyau flexible est conçu avec une structure annelée. Cette alternance de sections rigides et de zones souples lui confère à la fois une haute résistance à l'écrasement, une grande flexibilité pour éviter les nœuds, et une flottabilité neutre ou une résistance accrue aux UV selon qu'il s'agit d'un robot hydraulique ou électrique."
-        ],
-        "medias": [
-            {
-                "type": "image",
-                "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
-                "alt": "cleaner-img"
-            }
-        ]
+        "contenu": {
+            "fond-eau": true,
+            "blocs": [
+                {
+                    "type": "content-container",
+                    "id": "ch05-content-container"
+                },
+                {
+                    "type": "textbox",
+                    "id": "ch05-textbox-01",
+                    "classes": [
+                        "text-box",
+                        "contrail-one-regular",
+                        "ch05-element"
+                    ],
+                    "textes": [
+                        "Le tube connecté au filtre sert de conduit de transport étanche. Pour les nettoyeurs hydrauliques reliés à la filtration de la piscine, il achemine la saleté et l'eau pompée directement vers le système de filtration principal. Sur certains modèles, il guide également le mouvement du robot en lui permettant de se déplacer librement dans toutes les zones du bassin sans entrave."
+                    ],
+                    "ids-texte": [
+                        "ch05-text01"
+                    ],
+                    "medias": [],
+                    "image-inverse": false
+                },
+                {
+                    "type": "imgbox",
+                    "id": "ch05-imgbox",
+                    "classes": [
+                        "ch05-element"
+                    ],
+                    "medias": [
+                        {
+                            "type": "image",
+                            "has-container": true,
+                            "container-class": "cleaner",
+                            "container-id": "",
+                            "id": "ch05-cleaner-img",
+                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
+                            "alt": "ch05-cleaner-img"
+                        },
+                        {
+                            "type": "image",
+                            "has-container": true,
+                            "container-class": "object",
+                            "container-id": "ch05-object",
+                            "id": "ch05-tank-img",
+                            "src": "./assets/images/temp/OL_filtreur.png",
+                            "alt": "ch05-tank-img"
+                        }
+                    ]
+                },
+                {
+                    "type": "textbox",
+                    "id": "ch05-textbox-02",
+                    "classes": [
+                        "text-box",
+                        "contrail-one-regular",
+                        "ch05-element"
+                    ],
+                    "textes": [
+                        "Extrudé à partir de polyéthylène ou d'éthylène-acétate de vinyle (EVA), le tuyau flexible est conçu avec une structure annelée. Cette alternance de sections rigides et de zones souples lui confère à la fois une haute résistance à l'écrasement, une grande flexibilité pour éviter les nœuds, et une flottabilité neutre ou une résistance accrue aux UV selon qu'il s'agit d'un robot hydraulique ou électrique."
+                    ],
+                    "ids-texte": [
+                        "ch05-text02"
+                    ],
+                    "medias": [],
+                    "image-inverse": false
+                }
+            ]
+        }
     },
     {
         "id": "ch06",

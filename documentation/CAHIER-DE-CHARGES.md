@@ -52,22 +52,138 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 ```json
 {
-  "id": 1,
-  "titre": "Chapitre 01 : l'histoire du nettoyeur automatique",
-  "textes": [
-      "...",
-      "...",
-      "..."
-  ],
-  "medias": [
-    { "type": "image", "src": "assets/images/nettoyeur-automatique.webp", "alt": "..." }
-  ]
+  "id": "ch0...",
+  "titre": "Chapitre 0... : <br> ...",
+  "contenu": {
+    "fond-eau": true,
+    "blocs": [
+      //CONTENT CONTAINER (structure)
+      {
+        "type": "content-container",
+        "id": "ch0...-content-container"
+      },
+      // IMGBOX (structure)
+      {
+        "type": "imgbox",
+        "id": "ch0...-imgbox",
+        "classes": [
+          "ch0...-element"
+        ],
+        "medias": [
+          {
+            "type": "image",
+            "has-container": true,
+            "container-class": "object",
+            "container-id": "ch0...-object",
+            "id": "ch0...-object-img",
+            "src": "...",
+            "alt": "ch0...-object-img"
+          }
+        ]
+      },
+      // TEXTBOX (structure)
+      {
+        "type": "textbox",
+        "id": "ch0...-textbox",
+        "classes": [
+          "text-box",
+          "contrail-one-regular",
+          "ch0...-element"
+        ],
+        "textes": [
+          "...",
+          "..."
+        ],
+        "ids-texte": [
+          "ch0...-text01",
+          "ch0...-text02"
+        ],
+        "medias": [],
+        "image-inverse": false
+      },
+      // POOL CONTAINER (structure)
+      {
+        "type": "pool-container",
+        "id": "pool-container",
+        "contenu": [
+          {
+            "type": "div",
+            "id": "water-layer",
+            "is-container": true,
+            "sous-contenu": [
+              {
+                "type": "div",
+                "classes": [
+                  "wave",
+                  "wave-front"
+                ]
+              },
+              {
+                "type": "div",
+                "classes": [
+                  "reflections"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "div",
+            "id": "clean-trail",
+            "is-container": false
+          },
+          {
+            "type": "image",
+            "has-container": true,
+            "container-class": "cleaner",
+            "container-id": "",
+            "id": "cleaner-img",
+            "src": "./assets/imagOL_nettoyeur_vue_dessus.png",
+            "alt": "ch02-cleaner-img"
+          },
+          {
+            "type": "image",
+            "has-container": false,
+            "id": "drainer-img",
+            "src": "./assets/imagOL_nettoyeur_vue_trois_quart.png",
+            "alt": "ch02-drainer-img"
+          }
+        ]
+      }
+    ]
+  }
 }
+    
 ```
-- ID utilisé pour la recherche
-- Titre officiel utilisé pour le chapitre
-- Array de textes différents utilisés dans le chapitre
-- Array de médias différents utilisés dans le chapitre
+### Contenu d'un objet JSON : 
+
+- "id" : ID du chapitre
+- "titre" : titre du chapitre
+- "contenu" (object) : tout ce qui se retrouve dans le chapitre
+  - "fond-eau" (bool) : ajoute une div avec le background d'eau animé si retoure true
+  - "blocs" (array) : chaque bloc est un élément du DOM à placer
+
+4 types différents de blocs : content-container, textbox, imgbox, pool-container
+
+- *content-container* : conteneur pour le contenu du chapitre 
+  - "id" : ID du conteneur
+  - "type" : "content-container"
+
+- *textbox* : conteneur de texte. Peut contenir des images aussi.
+  - "id" : ID du conteneur
+  - "type" : "textbox"
+  - "classes" (array) : classes du conteneur
+  - "textes" (array) : tout les textes qui vont dans le conteneur. Séparés par des éléments P avec un ID distinct
+  - "ids-textes" (array) : IDs distincts pour chaque boite de texte
+  - "medias" (array d'objets) : banque d'images placées après le texte
+  - "image-inverse" (bool) : inverse les images et le texte si retourne true
+
+- *imgbox* : conteneur d'images. 
+  - "id" : ID du conteneur
+  - "type" : "imgbox"
+  - "classes" (array) : classes du conteneur
+  - "medias" (array d'objets) : banque d'images
+
+- *pool-container* : bloc spécial pour le chapitre 02. Fait apparaître une piscine.
 
 ## 6. La dataviz
 

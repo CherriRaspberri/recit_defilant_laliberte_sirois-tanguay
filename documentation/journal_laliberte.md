@@ -101,12 +101,35 @@ Aucune IA n'a été utilisée de mon côté.
 ## BETA ( partie 04 )
 
 ### Qu'est-ce que j'ai accompli depuis le dernier bloc?
+ANIMATIONS :
+- J'ai complété les animations GSAP du chapitre 03.
+- J'ai complété les animations GSAP du chapitre 04.
+- J'ai commencé les animations GSAP du chapitre 05.
 
+CRÉATION DE CHAPITRES DYNAMIQUE :
+- J'ai créé la structure JSON dans le fichier data.json.
+- J'ai créé la structure de création de chapitres en JS.
+
+COMPOSANTS VUE :
+- J'ai implémenté un composant de navigation de chapitres.
+- J'ai créé un widget avec l'API externe. (voir plus bas)
+
+DATAVIZ :
+- J'ai implémenté l'API externe au projet.
+- J'ai créé un widget permettant d'utiliser cette API.
+
+GITHUB :
+- J'ai pull tout mon travail sur GitHub.
 
 ### Quelle a été ma principale difficulté et comment je l'ai surmontée?
+Ma principale difficulté fut le manque de temps et l'implémentation JSON à HTML. J'ai passé de longues nuits à comprendre comment cela fonctionnait.
 
 ### Qu'est-ce que j'ai appris que je ne savais pas avant?
+Je ne savais pas comment me servir d'une API externe pour pouvoir insérer des données. J'ai appris comment fetch ces données et commet les implémenter dans un composant Vue.
 
 ### Quelle est ma prochaine étape concrète?
+- Finir les animations du chapitre 05.
+- Passer au QA : m'assurer que tout fonctionne parfaitement.
 
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Aucune IA n'a été utilisée de mon côté.
