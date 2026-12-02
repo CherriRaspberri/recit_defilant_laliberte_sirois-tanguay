@@ -1,101 +1,143 @@
 {
-  "id": "ch0...",
-  "titre": "Chapitre 0... : <br> ...",
-  "contenu": {
-    "fond-eau": true,
-    "blocs": [
-      //CONTENT CONTAINER (structure)
-      {
-        "type": "content-container",
-        "id": "ch0...-content-container"
-      },
-      // IMGBOX (structure)
-      {
-        "type": "imgbox",
-        "id": "ch0...-imgbox",
-        "classes": [
-          "ch0...-element"
-        ],
-        "medias": [
-          {
-            "type": "image",
-            "has-container": true,
-            "container-class": "object",
-            "container-id": "ch0...-object",
-            "id": "ch0...-object-img",
-            "src": "...",
-            "alt": "ch0...-object-img"
-          }
-        ]
-      },
-      // TEXTBOX (structure)
-      {
-        "type": "textbox",
-        "id": "ch0...-textbox",
-        "classes": [
-          "text-box",
-          "contrail-one-regular",
-          "ch0...-element"
-        ],
-        "textes": [
-          "...",
-          "..."
-        ],
-        "ids-texte": [
-          "ch0...-text01",
-          "ch0...-text02"
-        ],
-        "medias": [],
-        "image-inverse": false
-      },
-      // POOL CONTAINER (structure)
-      {
-        "type": "pool-container",
-        "id": "pool-container",
-        "contenu": [
-          {
-            "type": "div",
-            "id": "water-layer",
-            "is-container": true,
-            "sous-contenu": [
-              {
-                "type": "div",
+    "id": "ch01-title",
+    "titre": "Chapitre 1 : <br> La création du nettoyeur",
+    "contenu": {
+        "blocs": [
+            //CONTENT CONTAINER (structure)
+            {
+                "type": "content-container",
+                "id": "ch01-content-container"
+            },
+            // TEXTBOX (structure)
+            {
+                "type": "textbox",
+                "id": "ch01-textbox",
                 "classes": [
-                  "wave",
-                  "wave-front"
-                ]
-              },
-              {
-                "type": "div",
+                    "text-box",
+                    "contrail-one-regular"
+                ],
+                "textes": [
+                        "Avant l'invention des robots et aspirateurs automatiques, l'entretien des piscines reposait
+                        entièrement sur le travail manuel et l'huile de coude. On retirait les débris flottants à
+                        l'aide
+                        d'épuisettes à long manche, puis on frottait les parois et le fond avec des brosses
+                        manuelles
+                        pour décoller les algues avant de siphonner les saletés par gravité avec un simple tuyau
+                        d'arrosage.","À une époque où la technologie n'avait pas encore tout automatisé, chacun était fier
+                        d'entretenir son bassin soi-même, transformant cette corvée en un rituel estival simple et
+                        gratifiant. Le week-end venu, on s'attelait à cette tâche avec soin sous le soleil, partageant
+                        ce moment en famille au bord de l'eau claire.","Personne n'imaginait alors qu'un appareil autonome pourrait un jour prendre le relais.
+                        Jusqu'à
+                        ce
+                        que des ingénieurs décident de transformer l'entretien des piscines en un processus
+                        entièrement
+                        automatique. C'est ainsi que sont nés les premiers robots nettoyeurs, capables de parcourir
+                        le
+                        fond
+                        et les parois du bassin sans la moindre intervention humaine."
+                ],
+                "ids-texte": [
+                    "ch01-p1",
+                    "ch01-p2",
+                    "ch01-p3"
+                ],
+                "medias": [],
+                "image-inverse": false
+            },
+            // IMGBOX (structure)
+            {
+                "type": "imgbox",
+                "id": "ch01-imgbox-01",
                 "classes": [
-                  "reflections"
+                    "ch01-element"
+                ],
+                "medias": [
+                    {
+                        "type": "image",
+                        "has-container": false,
+                        "container-class": "object",
+                        "container-id": "ch0...-object",
+                        "id": "tv",
+                        "src": "assets/images/ch-01/tv_sans_fond.webp",
+                        "alt": "Télévision"
+                    }
+          {
+                        "type": "image",
+                        "has-container": true,
+                        "container-class": "images_ch1",
+                        "container-id": "images_ch1-object",
+                        "id": "piscine",
+                        "src": "assets/images/ch-01/avant.webp",
+                        "alt": "Nettoyeur de piscine"
+                    }
+          {
+                        "type": "image",
+                        "has-container": true,
+                        "container-class": "images_ch1",
+                        "container-id": "images_ch1-object",
+                        "id": "homme",
+                        "src": "assets/images/ch-01/homme_content.webp",
+                        "alt": "Homme heureux"
+                    }
+          {
+                        "type": "image",
+                        "has-container": true,
+                        "container-class": "images_ch1",
+                        "container-id": "images_ch1-object",
+                        "id": "nettoyeur",
+                        "src": "assets/images/ch-01/nettoyeur_sans_fond.webp",
+                        "alt": "Nettoyeur automatique"
+                    }
                 ]
-              }
-            ]
-          },
-          {
-            "type": "div",
-            "id": "clean-trail",
-            "is-container": false
-          },
-          {
-            "type": "image",
-            "has-container": true,
-            "container-class": "cleaner",
-            "container-id": "",
-            "id": "cleaner-img",
-            "src": "./assets/imagOL_nettoyeur_vue_dessus.png",
-            "alt": "ch02-cleaner-img"
-          },
-          {
-            "type": "image",
-            "has-container": false,
-            "id": "drainer-img",
-            "src": "./assets/imagOL_nettoyeur_vue_trois_quart.png",
-            "alt": "ch02-drainer-img"
-          }
+            },
+            // POOL CONTAINER (structure)
+            {
+                "type": "pool-container",
+                "id": "pool-container",
+                "contenu": [
+                    {
+                        "type": "div",
+                        "id": "water-layer",
+                        "is-container": true,
+                        "sous-contenu": [
+                            {
+                                "type": "div",
+                                "classes": [
+                                    "wave",
+                                    "wave-front"
+                                ]
+                            },
+                            {
+                                "type": "div",
+                                "classes": [
+                                    "reflections"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "div",
+                        "id": "clean-trail",
+                        "is-container": false
+                    },
+                    {
+                        "type": "image",
+                        "has-container": true,
+                        "container-class": "cleaner",
+                        "container-id": "",
+                        "id": "cleaner-img",
+                        "src": "./assets/imagOL_nettoyeur_vue_dessus.png",
+                        "alt": "ch02-cleaner-img"
+                    },
+                    {
+                        "type": "image",
+                        "has-container": false,
+                        "id": "drainer-img",
+                        "src": "./assets/imagOL_nettoyeur_vue_trois_quart.png",
+                        "alt": "ch02-drainer-img"
+                    }
+                ]
+            }
         ]
-      }
-    ]
-  }
+    }
 }
