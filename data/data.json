@@ -50,31 +50,6 @@
                     "id": "pool-container",
                     "contenu": [
                         {
-                            "type": "div",
-                            "id": "water-layer",
-                            "is_container": true,
-                            "sous_contenu": [
-                                {
-                                    "type": "div",
-                                    "classes": [
-                                        "wave",
-                                        "wave-front"
-                                    ]
-                                },
-                                {
-                                    "type": "div",
-                                    "classes": [
-                                        "reflections"
-                                    ]
-                                }
-                            ]
-                        },
-                        {
-                            "type": "div",
-                            "id": "clean-trail",
-                            "is_container": false
-                        },
-                        {
                             "type": "image",
                             "has_container": true,
                             "container_class": "cleaner",
@@ -87,7 +62,7 @@
                             "type": "image",
                             "has_container": false,
                             "id": "drainer-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
+                            "src": "./assets/images/ch-02/temp_pool_drain.png",
                             "alt": "ch02-drainer-img"
                         }
                     ]

@@ -13,6 +13,8 @@ import * as ch07 from "./chapitres/ch-07.js";
 import { createNavigation } from "./navigation.js";
 import { createProgressBar } from "./navigation.js";
 
+const chapterModules = [ ch01, ch02, ch03, ch04, ch05, ch06, ch07 ];
+
 // #region Vue implementation 
 
 //---
@@ -118,7 +120,8 @@ function createWeatherWidget(temp, rain) {
 
 // #region Chapter creation
 // 
-const chapterModules = [ ch01, ch02, ch03, ch04, ch05, ch06, ch07 ];
+
+
 // Loads chapters contents from json file
 async function loadChapters() {
     const response = await fetch("../data/data.json");
@@ -161,23 +164,29 @@ async function init() {
     // Fetches DOM element recit 
     const recit = document.getElementById("recit");
     // Adds every chapter in the recit
-    recit.innerHTML = chapters.map((chapter, index) => {
+    let chaptersListHTML = chapters.map((chapter, index) => {
         if (chapter.id === "ch02" || chapter.id === "ch03" || chapter.id === "ch04" || chapter.id === "ch05") {
             return createChapter(chapter, chapterModules[index]);
         }
     }).join('');
 
-    // For each chapter, animates it
-    chapters.forEach((chapter) => {
+    recit.insertAdjacentHTML("beforeend", chaptersListHTML);
 
+    // For each chapter, animates it
+    chapters.forEach((chapter, index) => {
+        if (chapter.id === "ch02" || chapter.id === "ch03" || chapter.id === "ch04") {
+            const chapterElement = document.getElementById(chapter.id);
+            chapterModules[index].animate();
+        }
     });
 
     // Weather widget creation
     await showWeather();
     createWeatherWidget(temperatures, rain);
-
+    // Selects every new chapter created
+    let navChaptersList = document.querySelectorAll("section");
     // Adds the nav bar in the project
-    window.nav = createNavigation(chaptersArray);
+    window.nav = createNavigation(navChaptersList);
     // Adds progression bar in the project
     window.nav = createProgressBar();
 

@@ -16,8 +16,7 @@
 /* #region text areas */
 
 #ch02-content-container {
-    width: 75%;
-    padding: 0 5%;
+    width: 100%;
 }
 
 #ch02-title {
@@ -29,8 +28,10 @@
     - displays p evenly in a row
 */
 #ch02-textbox {
-    width: 100%;
+    width: 70%;
     max-width: none;
+
+    padding-left: 5%;
 
     display: flex;
     justify-content: space-between;

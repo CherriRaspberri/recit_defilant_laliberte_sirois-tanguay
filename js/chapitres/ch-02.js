@@ -56,11 +56,35 @@ function renderTextbox(block) {
     `;
 }
 
+function renderMedia(media) {
+    // Creates img with info given from JSON
+    const img = `<img src="${media.src}" id="${media.id}" alt="${media.alt}">`;
+
+    // If img has container, wrap it around
+    if (media.has_container) {
+        return `
+            <div class="${media.container_class}">
+                ${img}
+            </div>
+        `;
+    }
+
+    // If no container, return just the img
+    return img;
+}
+
 // Special unique function : renders a pool
 function renderPool(block) {
     return `
         <div id="${block.id}">
-            
+            <div id="water-layer">
+                <div class="wave wave-front"></div>
+                <div class="reflections"></div>
+            </div>
+
+            <div id="clean-trail"></div>
+            ${renderMedia(block.contenu[0])}
+            ${renderMedia(block.contenu[1])}
         </div>
     `;
 }
