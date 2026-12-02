@@ -92,3 +92,70 @@
   z-index: 20;
   transform: translateX(-101%);
 }
+
+/*Mobile*/
+@media (max-width: 1024px) {
+  #ch07 #ch07-text-container {
+    padding: 3.5vh 12% 0 6%; 
+  }
+
+  #ch07 #ch07-title h2 {
+    font-size: 2.7rem;
+    line-height: 1.15;
+  }
+
+  #ch07 #ch07-text {
+    width: 100%;
+    max-width: 720px;
+    min-height: 195px;
+  }
+
+  #ch07 #ch07-p1,
+  #ch07 #ch07-p2,
+  #ch07 #ch07-p3 {
+    font-size: 1.6rem;
+    line-height: 1.4;
+  }
+
+  /* Conteneur des 4 images (#rencontre2, #rencontre, #solution, #point-dinterrogation) */
+  #ch07 .images_ch7 {
+    top: 68%;
+    left: 47%;
+    width: 82vw;
+    height: 46vh;
+  }
+
+  #ch07 .images_ch7 img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 600px) {
+  #ch07 #ch07-text-container {
+    padding: 3vh 15% 0 5%; 
+  }
+
+  #ch07 #ch07-title h2 {
+    font-size: 2.1rem;
+  }
+
+  #ch07 #ch07-text {
+    min-height: 230px; 
+  }
+
+  #ch07 #ch07-p1,
+  #ch07 #ch07-p2,
+  #ch07 #ch07-p3 {
+    font-size: 1.25rem;
+    line-height: 1.35;
+  }
+
+  #ch07 .images_ch7 {
+    top: 72%;
+    left: 46%;
+    width: 84vw;
+    height: 39vh;
+  }
+}
