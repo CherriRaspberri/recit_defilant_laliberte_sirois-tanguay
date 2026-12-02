@@ -124,7 +124,7 @@ function createWeatherWidget(temp, rain) {
 
 // Loads chapters contents from json file
 async function loadChapters() {
-    const response = await fetch("../data/data.json");
+    const response = await fetch("./data/data.json");
     const chaptersList = response.json();
     return chaptersList;
 }
