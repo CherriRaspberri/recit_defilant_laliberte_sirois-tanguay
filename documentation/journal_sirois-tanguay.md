@@ -66,3 +66,21 @@ Rendre le tout plus beau et améliorer le premier chapitre.
 
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Le IA ma appris comment bien placer et faire des animations qui ont un sense. Aussi ça ma aider a débuger mon js et mon css pour le chapitre 7.
+
+
+## Questions quatrième semaine :
+
+### Qu'est-ce que j'ai accompli depuis le dernier bloc?
+J'ai fais la version cellulaire et écrans plus petits de mes chapitres. Fini tout mes assets et bien mises. Régler des problème d'animation
+
+### Quelle a été ma principale difficulté et comment je l'ai surmontée?
+J'ai eu un gros problème avec le responsive de mon chapitre 01. La première image ne rentrait pas avec les autres. Pour surmonter, j'ai dû faire des calcul pour que mon image devient plus petit selon la taille de l'image.
+
+### Qu'est-ce que j'ai appris que je ne savais pas avant?
+Faire des calcules en CSS pour les version mobile.
+
+### Quelle est ma prochaine étape concrète?
+Régler les soucis qui vont être découvert au cours. Terminer l'esthétique manquante.
+
+### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+J'ai posé des questions pour me défaire de mon problème de mobile avec mon chapitre 01. Ma télévison ne voulait pas cadrer la première image seulement. J'ai appris plus sur le css mobile.

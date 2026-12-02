@@ -1,119 +1,101 @@
-[
-    {
-        "id": "ch01",
-        "titre": "Chapitre 01 : la naissance du nettoyeur automatique",
-        "textes": [
-            "...",
-            "...",
-            "..."
+{
+  "id": "ch0...",
+  "titre": "Chapitre 0... : <br> ...",
+  "contenu": {
+    "fond-eau": true,
+    "blocs": [
+      //CONTENT CONTAINER (structure)
+      {
+        "type": "content-container",
+        "id": "ch0...-content-container"
+      },
+      // IMGBOX (structure)
+      {
+        "type": "imgbox",
+        "id": "ch0...-imgbox",
+        "classes": [
+          "ch0...-element"
         ],
         "medias": [
-            {
-                "type": "image",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
-            }
+          {
+            "type": "image",
+            "has-container": true,
+            "container-class": "object",
+            "container-id": "ch0...-object",
+            "id": "ch0...-object-img",
+            "src": "...",
+            "alt": "ch0...-object-img"
+          }
         ]
-    },
-    {
-        "id": "ch02",
-        "titre": "Chapitre 02 : l'évolution au fil du temps du nettoyeur",
-        "textes": [
-            "...",
-            "...",
-            "..."
+      },
+      // TEXTBOX (structure)
+      {
+        "type": "textbox",
+        "id": "ch0...-textbox",
+        "classes": [
+          "text-box",
+          "contrail-one-regular",
+          "ch0...-element"
         ],
-        "medias": [
-            {
-                "type": "image-01",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
-            },
-            {
-                "type": "image-02",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
-            }
-        ]
-    },
-    {
-        "id": "ch03",
-        "titre": "Chapitre 03 : les composantes d'un nettoyeur - Partie 01",
         "textes": [
-            "...",
-            "...",
-            "..."
+          "...",
+          "..."
         ],
-        "medias": [
-            {
-                "type": "image",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
-            }
-        ]
-    },
-    {
-        "id": "ch04",
-        "titre": "Chapitre 04 : les composantes d'un nettoyeur - Partie 02",
-        "textes": [
-            "...",
-            "...",
-            "..."
+        "ids-texte": [
+          "ch0...-text01",
+          "ch0...-text02"
         ],
-        "medias": [
-            {
-                "type": "image",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
-            }
+        "medias": [],
+        "image-inverse": false
+      },
+      // POOL CONTAINER (structure)
+      {
+        "type": "pool-container",
+        "id": "pool-container",
+        "contenu": [
+          {
+            "type": "div",
+            "id": "water-layer",
+            "is-container": true,
+            "sous-contenu": [
+              {
+                "type": "div",
+                "classes": [
+                  "wave",
+                  "wave-front"
+                ]
+              },
+              {
+                "type": "div",
+                "classes": [
+                  "reflections"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "div",
+            "id": "clean-trail",
+            "is-container": false
+          },
+          {
+            "type": "image",
+            "has-container": true,
+            "container-class": "cleaner",
+            "container-id": "",
+            "id": "cleaner-img",
+            "src": "./assets/imagOL_nettoyeur_vue_dessus.png",
+            "alt": "ch02-cleaner-img"
+          },
+          {
+            "type": "image",
+            "has-container": false,
+            "id": "drainer-img",
+            "src": "./assets/imagOL_nettoyeur_vue_trois_quart.png",
+            "alt": "ch02-drainer-img"
+          }
         ]
-    },
-    {
-        "id": "ch05",
-        "titre": "Chapitre 05 : les composantes d'un nettoyeur - Partie 03",
-        "textes": [
-            "...",
-            "...",
-            "..."
-        ],
-        "medias": [
-            {
-                "type": "image",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
-            }
-        ]
-    },
-    {
-        "id": "ch06",
-        "titre": "Chapitre 06 : la chute des manches télescopiques",
-        "textes": [
-            "...",
-            "...",
-            "..."
-        ],
-        "medias": [
-            {
-                "type": "image",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
-            }
-        ]
-    },
-    {
-        "id": "ch07",
-        "titre": "Chapitre 07 : la solution du problème entre les manches télescopiques et les nettoyeurs automatiques",
-        "textes": [
-            "...",
-            "...",
-            "..."
-        ],
-        "medias": [
-            {
-                "type": "image",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
-            }
-        ]
-    }
-]
+      }
+    ]
+  }
+}
