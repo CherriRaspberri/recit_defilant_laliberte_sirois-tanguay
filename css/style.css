@@ -31,7 +31,6 @@
   --water-bg-base-light: var(--color-fourth);
   --water-bg-base-mid: var(--color-third);
   --water-bg-base-dark: var(--text-color-primary);
-
 }
 
 /* Google fonts */
@@ -45,13 +44,4 @@
   font-family: "Contrail One", sans-serif;
   font-weight: 400;
   font-style: normal;
-}
-
-.progression {
-  position: fixed;
-  inset: 0 0 auto 0;
-  z-index: 1;
-  height: 6px;
-  background: #FF2B47;
-  transform-origin: left;
 }

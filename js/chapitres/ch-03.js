@@ -1,7 +1,9 @@
 // Olivier Laliberte 2026
+
 const mm = gsap.matchMedia();
 
 mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // #region Images setup
     // Centers cleaner and broom at the middle of the view width before animations
     // Fetches cleaner and broom
     let cleanerImg = document.getElementById("ch03-cleaner-img");
@@ -33,8 +35,9 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
         x: targetX - broomCenterX,
         y: targetY - broomCenterY
     })
+    // #endregion
 
-    // SplitText extension
+    // #region SplitText extension
     // Used for title animation
     const splitTitle = SplitText.create("#ch03-title", {
         type: "words, chars"
@@ -56,8 +59,9 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
 
     // Bool : checks if title animation has played or not
     let titleHasPlayed = false;
+    // #endregion
 
-    // ScrollTrigger : 
+    // #region ScrollTrigger 
     // - Pins the chapter for 4000 px to let the animations play out in the timeline properly
     // - Has an update trigger : when it reaches 10% of its completion, trigger automatically the title animation
     const tlCh03 = gsap.timeline({
@@ -80,7 +84,9 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
             }
         }
     });
+    // #endregion
 
+    // #region animation timelines
     // Background animation (idle) :
     // Moves the gradients to create a wave animation
     gsap.timeline({ repeat: -1, yoyo: true })
@@ -138,7 +144,7 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
             duration: 0.2,
             ease: "back.out(1.7)"
         })
-        // Step 3 : move items to their right location
+        // Step 3 : move items to their right locations
         // Moves cleaner to its original location
         .to("#ch03-cleaner-img", {
             x: 0,
@@ -191,4 +197,5 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
         // Text animations
         .to("#ch03-text01", { opacity: 1 })
         .to("#ch03-text02", { opacity: 1 }, "+=0.6");
+    // #endregion
 });
