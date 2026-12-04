@@ -14,22 +14,23 @@
 
   --color-primary: #91DEF3;
   --color-primary-highlights: #BCEDF6;
-
   --color-secondary: #FFE66D;
   --color-secondary-highlights: #E3D26F;
+  --color-third: #0e6c86;
+  --color-fourth: #4490a5;
 
-    --color-third: #0e6c86;
-    --color-fourth: #4490a5;
+  --text-color-primary: #0b314e;
+  /* border color is the same as the text color */
+  --border-color: var(--text-color-primary);
 
-    --text-color-primary: #0b314e;
 
-    /* Variables used for background in chapters 03 - 04 - 05 */
-    --water-bg-core: var(--color-white);
-    --water-bg-bright: var(--color-primary-highlights);
-    --water-bg-mid: var(--color-primary);
-    --water-bg-base-light: var(--color-fourth);
-    --water-bg-base-mid: var(--color-third);
-    --water-bg-base-dark: var(--text-color-primary);
+  /* Variables used for background in chapters 03 - 04 - 05 */
+  --water-bg-core: var(--color-white);
+  --water-bg-bright: var(--color-primary-highlights);
+  --water-bg-mid: var(--color-primary);
+  --water-bg-base-light: var(--color-fourth);
+  --water-bg-base-mid: var(--color-third);
+  --water-bg-base-dark: var(--text-color-primary);
 }
 
 /* Google fonts */
@@ -43,13 +44,4 @@
   font-family: "Contrail One", sans-serif;
   font-weight: 400;
   font-style: normal;
-}
-
-.progression {
-  position: fixed;
-  inset: 0 0 auto 0;
-  z-index: 1;
-  height: 6px;
-  background: #FF2B47;
-  transform-origin: left;
 }

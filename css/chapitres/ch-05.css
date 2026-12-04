@@ -1,5 +1,30 @@
+/* Olivier Laliberte - 2026 */
+/*
+    Chapter 05 : 
+    - Background : moving gradient tides to simulate waves (idle animation) (darker than ch04)
+    - Displayed in one column : text -> imgs -> text
+*/
 #ch05 {
-    background-color: var(--color-primary);
+    position: relative;
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100vh;
+    padding: 2.5% 7.5%;
+}
+#ch05::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+    background:
+        linear-gradient(to bottom, var(--color-third) 0%, rgba(11, 49, 78, 0) 90px),
+        linear-gradient(to top, var(--color-third) 0%, rgba(11, 49, 78, 0) 90px);
 }
 
 #ch05-text-container {
@@ -20,6 +45,7 @@
 #ch05-text01 {
     opacity: 0;
 }
+
 #ch05-text02 {
     opacity: 0;
 }
