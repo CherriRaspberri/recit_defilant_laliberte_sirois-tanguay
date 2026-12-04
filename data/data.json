@@ -1,6 +1,6 @@
 [
     {
-        "id": "ch01-title",
+        "id": "ch01",
         "titre": "Chapitre 1 : <br> La création du nettoyeur",
         "contenu": {
             "blocs": [
@@ -357,7 +357,7 @@
         }
     },
     {
-        "id": "ch06-title",
+        "id": "ch06",
         "titre": "Chapitre 6 : <br> Les problèmes",
         "contenu": {
             "blocs": [
@@ -414,7 +414,7 @@
             }
     },
     {
-        "id": "ch07-title",
+        "id": "ch07",
         "titre": "Chapitre 7 : <br> Les solutions",
         "contenu": {
             "blocs": [

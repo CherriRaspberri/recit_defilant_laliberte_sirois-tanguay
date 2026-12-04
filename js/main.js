@@ -165,19 +165,16 @@ async function init() {
     const recit = document.getElementById("recit");
     // Adds every chapter in the recit
     let chaptersListHTML = chapters.map((chapter, index) => {
-        if (chapter.id === "ch02" || chapter.id === "ch03" || chapter.id === "ch04" || chapter.id === "ch05") {
             return createChapter(chapter, chapterModules[index]);
-        }
     }).join('');
 
     recit.insertAdjacentHTML("beforeend", chaptersListHTML);
 
     // For each chapter, animates it
     chapters.forEach((chapter, index) => {
-        if (chapter.id === "ch02" || chapter.id === "ch03" || chapter.id === "ch04") {
             const chapterElement = document.getElementById(chapter.id);
             chapterModules[index].animate();
-        }
+        
     });
 
     // Weather widget creation

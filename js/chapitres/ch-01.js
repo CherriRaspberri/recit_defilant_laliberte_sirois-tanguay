@@ -1,20 +1,54 @@
-
-  // js/chapitres/ch-03.js
-// Chapitre 3 : responsable, Prénom
-
-// Appelée par main.js pendant la construction de la section.
-// Retourne le HTML du chapitre sous le <h2> : le texte et le média.
 export function createMedia(chapter) {
   // Un point de départ : un <p> par paragraphe de chapter.texte.
   // Texte et images en alternance? Voir plus haut, dans les données.
-  const paragraphs = chapter.texte.map((p) => `<p>${p}</p>`).join("");
+  console.log(chapter);
+
+  // ${chapter}
 
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
-    ${paragraphs}
-    <div class="foret"></div>
+   <div class="ch01-content-container" id="ch01-content-container">
+                <div class="text-box contrail-one-regular" id="ch01-text">
+
+                    <p id="ch01-p1">
+                       ${chapter.contenu.blocs[1]["textes"][0]}
+                    </p>
+
+                    <p id="ch01-p2">
+                       ${chapter.contenu.blocs[1]["textes"][1]}
+                    </p>
+
+                     <p id="ch01-p2">
+                       ${chapter.contenu.blocs[1]["textes"][2]}
+                    </p>
+
+                </div>
+
+                <div class="images_ch1" id="images_ch1">
+                <div class="ecran-noir-tv"></div>
+                <img src="${chapter.contenu.blocs[2]["medias"][0]["src"]}" 
+                  alt="${chapter.contenu.blocs[2]["medias"][0]["alt"]}"
+                  class="rencontre" 
+                  id="${chapter.contenu.blocs[2]["medias"][0]["id"]}">
+                <img src="${chapter.contenu.blocs[2]["medias"][1]["src"]}" 
+                  alt="${chapter.contenu.blocs[2]["medias"][1]["alt"]}"
+                  class="rencontre" 
+                  id="${chapter.contenu.blocs[2]["medias"][1]["id"]}">
+                <img src="${chapter.contenu.blocs[2]["medias"][2]["src"]}" 
+                  alt="${chapter.contenu.blocs[2]["medias"][2]["alt"]}"
+                  class="rencontre" 
+                  id="${chapter.contenu.blocs[2]["medias"][2]["id"]}">
+                <img src="${chapter.contenu.blocs[2]["medias"][3]["src"]}" 
+                  alt="${chapter.contenu.blocs[2]["medias"][3]["alt"]}"
+                  class="rencontre" 
+                  id="${chapter.contenu.blocs[2]["medias"][3]["id"]}">
+                </div>
+                </div>
+            </div>
   `;
 }
+
+
 
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
@@ -90,4 +124,5 @@ tlCh01.to("#ch01-p1", {
 
   .to({}, { duration: 0.8 });
 
-}
+  }
+

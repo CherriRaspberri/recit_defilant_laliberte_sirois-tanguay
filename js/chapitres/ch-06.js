@@ -1,12 +1,38 @@
-  export function createMedia(chapter) {
+export function createMedia(chapter) {
   // Un point de départ : un <p> par paragraphe de chapter.texte.
   // Texte et images en alternance? Voir plus haut, dans les données.
-  const paragraphs = chapter.texte.map((p) => `<p>${p}</p>`).join("");
+  console.log(chapter);
+
+  // ${chapter}
 
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return `
-    ${paragraphs}
-    <div class="foret"></div>
+   <div class="ch06-content-container" id="ch06-content-container">
+                <div class="text-box contrail-one-regular" id="ch06-text">
+
+                    <p id="ch06-p1">
+                       ${chapter.contenu.blocs[1]["textes"][0]}
+                    </p>
+
+                    <p id="ch06-p2">
+                       ${chapter.contenu.blocs[1]["textes"][1]}
+                    </p>
+
+                </div>
+
+                <div class="images_ch6" id="images_ch6">
+                  <h2 class="gros-mais">MAIS</h2>
+                 <img src="${chapter.contenu.blocs[2]["medias"][0]["src"]}" 
+                  alt="${chapter.contenu.blocs[2]["medias"][0]["alt"]}"
+                  class="rencontre" 
+                  id="${chapter.contenu.blocs[2]["medias"][0]["id"]}">
+                <img src="${chapter.contenu.blocs[2]["medias"][1]["src"]}" 
+                  alt="${chapter.contenu.blocs[2]["medias"][1]["alt"]}"
+                  class="rencontre" 
+                  id="${chapter.contenu.blocs[2]["medias"][1]["id"]}">
+                </div>
+                </div>
+            </div>
   `;
 }
 
