@@ -1,4 +1,51 @@
-gsap.registerPlugin(ScrollTrigger);
+export function createMedia(chapter) {
+  // Un point de départ : un <p> par paragraphe de chapter.texte.
+  // Texte et images en alternance? Voir plus haut, dans les données.
+ console.log(chapter);
+
+  // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
+  return `
+   <div class="ch07-content-container" id="ch07-content-container">
+                <div class="text-box contrail-one-regular" id="ch07-text">
+
+                    <p id="ch07-p1">
+                        ${chapter}
+                    </p>
+
+                    <p id="ch07-p2">
+                        Après de longues négociations, le clan des manches télescopiques et celui des nettoyeurs
+                        automatiques ont finalement trouvé un terrain d'entente. Chacun a reconnu l'utilité de
+                        l'autre :
+                        l'automatisation pour le nettoyage quotidien du fond, et les outils manuels pour les
+                        finitions
+                        précises et les recoins difficiles d'accès.
+                    </p>
+
+                    <p id="ch07-p3">
+                        Cette trêve semble ramener le calme autour des bassins, mais doit-on tout de même avoir peur
+                        pour la suite ? Avec des technologies toujours plus autonomes et intelligentes, l'équilibre
+                        entre l'humain et la machine reste fragile.
+                    </p>
+                </div>
+
+                <div class="images_ch7" id="images_ch7">
+                    <img src="assets/images/ch-07/rencontre_01_sans_fond.webp" alt="Conseil de personne qui discute"
+                        class="rencontre" id="rencontre">
+                    <img src="assets/images/ch-07/rencontre_02_sans_fond.webp" alt="Conseil de personne qui discute"
+                        class="rencontre2" id="rencontre2">
+                    <img src="assets/images/ch-07/acoord_sans_fond.webp" alt="Deux personnage ce serre la main"
+                        class="solution" id="solution">
+                    <img src="assets/images/ch-07/point-dinterrogation.webp" alt="Point d'interrogation"
+                        class="point-dinterrogation" id="point-dinterrogation">
+                </div>
+            </div>
+  `;
+}
+
+// Appelée par main.js, une fois tout le HTML dans la page.
+// section : l'élément <section> de ce chapitre.
+export function animate(section, chapter) {
+ gsap.registerPlugin(ScrollTrigger);
 
 // État initial : titre visible, paragraphes et les 4 images cachés en fondu
 gsap.set("#ch07-title", { opacity: 1, y: 0 });
@@ -94,3 +141,5 @@ tlCh07.to("#ch07-p1", {
   }, "<")
 
   .to({}, { duration: 0.8 });
+
+}
