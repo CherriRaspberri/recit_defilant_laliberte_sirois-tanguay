@@ -13,7 +13,7 @@ import * as ch07 from "./chapitres/ch-07.js";
 import { createNavigation } from "./navigation.js";
 import { createProgressBar } from "./navigation.js";
 
-const chapterModules = [ ch01, ch02, ch03, ch04, ch05, ch06, ch07 ];
+const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06, ch07];
 
 // #region Vue implementation 
 
@@ -165,16 +165,16 @@ async function init() {
     const recit = document.getElementById("recit");
     // Adds every chapter in the recit
     let chaptersListHTML = chapters.map((chapter, index) => {
-            return createChapter(chapter, chapterModules[index]);
+        return createChapter(chapter, chapterModules[index]);
     }).join('');
 
     recit.insertAdjacentHTML("beforeend", chaptersListHTML);
 
     // For each chapter, animates it
     chapters.forEach((chapter, index) => {
-            const chapterElement = document.getElementById(chapter.id);
-            chapterModules[index].animate();
-        
+        const chapterElement = document.getElementById(chapter.id);
+        chapterModules[index].animate();
+
     });
 
     // Weather widget creation

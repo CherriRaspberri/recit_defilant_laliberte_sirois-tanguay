@@ -52,7 +52,7 @@ export function createMedia(chapter) {
 
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
-export function animate(section, chapter) {
+export function animate() {
   gsap.registerPlugin(ScrollTrigger);
 
 // État initial : le titre reste visible en permanence
