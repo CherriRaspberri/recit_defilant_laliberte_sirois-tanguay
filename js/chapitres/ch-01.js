@@ -14,11 +14,11 @@ export function createMedia(chapter) {
                        ${chapter.contenu.blocs[1]["textes"][0]}
                     </p>
 
-                    <p id="ch01-p2">
+                    <p id="${chapter.contenu.blocs[1]["ids-texte"][1]}">
                        ${chapter.contenu.blocs[1]["textes"][1]}
                     </p>
 
-                     <p id="ch01-p2">
+                     <p id="${chapter.contenu.blocs[1]["ids-texte"][2]}">
                        ${chapter.contenu.blocs[1]["textes"][2]}
                     </p>
 
