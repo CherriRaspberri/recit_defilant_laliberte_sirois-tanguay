@@ -84,3 +84,27 @@ Régler les soucis qui vont être découvert au cours. Terminer l'esthétique ma
 
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 J'ai posé des questions pour me défaire de mon problème de mobile avec mon chapitre 01. Ma télévison ne voulait pas cadrer la première image seulement. J'ai appris plus sur le css mobile.
+
+## Questions cinquième semaine :
+
+### Qu'est-ce que j'ai accompli depuis le dernier bloc?
+J'ai fais le json de ma partie.
+
+### Quelle a été ma principale difficulté et comment je l'ai surmontée?
+J'ai eu de la misère à comprendre comment faire focntionner le json. Je t'ai poser des beaucoups de questions pour comprendre.
+
+### Qu'est-ce que j'ai appris que je ne savais pas avant?
+Comment fetch des informations du json.
+
+### Quelle est ma prochaine étape concrète?
+Amélioration de ma version mobile et régler les petits problèmes.
+
+### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Non je n'ai pas utilisé.
+
+
+## QA croisée (QA que j'ai fait du récit d'une autre équipe)
+
+- Dépôt testé (Dépot GitHub du récit de l'autre équipe) : https://github.com/MrPoutineQc/warren-theriault_recit-defilant
+- Récit testé (Site web live du récit de l'autre équipe) : https://mrpoutineqc.github.io/warren-theriault_recit-defilant/
+- Mon rapport de tests croisés : [(le lien de l'issue « Rapport de tests : Prénom »)](https://github.com/MrPoutineQc/warren-theriault_recit-defilant/issues/9)
