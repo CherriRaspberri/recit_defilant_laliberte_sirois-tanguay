@@ -1,19 +1,80 @@
 [
     {
         "id": "ch01",
-        "titre": "Chapitre 01 : la naissance du nettoyeur automatique",
-        "textes": [
-            "...",
-            "...",
-            "..."
-        ],
-        "medias": [
-            {
-                "type": "image",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
+        "titre": "Chapitre 1 : <br> La création du nettoyeur",
+        "contenu": {
+            "blocs": [
+                {
+                    "type": "content-container",
+                    "id": "ch01-content-container"
+                },
+                {
+                    "type": "textbox",
+                    "id": "ch01-text",
+                    "classes": [
+                        "text-box",
+                        "contrail-one-regular"
+                    ],
+                    "textes": [
+                        "Avant l'invention des robots et aspirateurs automatiques, l'entretien des piscines reposait entièrement sur le travail manuel et l'huile de coude. On retirait les débris flottants à l'aide d'épuisettes à long manche, puis on frottait les parois et le fond avec des brosses manuelles pour décoller les algues avant de siphonner les saletés par gravité avec un simple tuyau d'arrosage.",
+                        "À une époque où la technologie n'avait pas encore tout automatisé, chacun était fier d'entretenir son bassin soi-même, transformant cette corvée en un rituel estival simple et gratifiant. Le week-end venu, on s'attelait à cette tâche avec soin sous le soleil, partageant ce moment en famille au bord de l'eau claire.",
+                        "Personne n'imaginait alors qu'un appareil autonome pourrait un jour prendre le relais. Jusqu'à ce que des ingénieurs décident de transformer l'entretien des piscines en un processus entièrement automatique. C'est ainsi que sont nés les premiers robots nettoyeurs, capables de parcourir le fond et les parois du bassin sans la moindre intervention humaine."
+                    ],
+                    "ids-texte": [
+                        "ch01-p1",
+                        "ch01-p2",
+                        "ch01-p3"
+                    ],
+                    "medias": [],
+                    "image-inverse": false
+                },
+                    {
+                        "type": "imgbox",
+                        "id": "ch01-imgbox-01",
+                        "classes": [
+                            "ch01-element"
+                        ],
+                        "medias": [
+                            {
+                                "type": "image",
+                                "has-container": false,
+                                "container-class": "object",
+                                "container-id": "",
+                                "id": "tv",
+                                "src": "assets/images/ch-01/tv_sans_fond.webp",
+                                "alt": "Télévision"
+                            },
+                            {
+                                "type": "image",
+                                "has-container": true,
+                                "container-class": "images_ch1",
+                                "container-id": "images_ch1-object",
+                                "id": "piscine",
+                                "src": "assets/images/ch-01/avant.webp",
+                                "alt": "Nettoyeur de piscine"
+                            },
+                            {
+                                "type": "image",
+                                "has-container": true,
+                                "container-class": "images_ch1",
+                                "container-id": "images_ch1-object",
+                                "id": "homme",
+                                "src": "assets/images/ch-01/homme_content.webp",
+                                "alt": "Homme heureux"
+                            },
+                            {
+                                "type": "image",
+                                "has-container": true,
+                                "container-class": "images_ch1",
+                                "container-id": "images_ch1-object",
+                                "id": "nettoyeur",
+                                "src": "assets/images/ch-01/nettoyeur_sans_fond.webp",
+                                "alt": "Nettoyeur automatique"
+                            }
+                        ]
+                    }
+                ]
             }
-        ]
     },
     {
         "id": "ch02",
@@ -50,6 +111,31 @@
                     "id": "pool-container",
                     "contenu": [
                         {
+                            "type": "div",
+                            "id": "water-layer",
+                            "is_container": true,
+                            "sous_contenu": [
+                                {
+                                    "type": "div",
+                                    "classes": [
+                                        "wave",
+                                        "wave-front"
+                                    ]
+                                },
+                                {
+                                    "type": "div",
+                                    "classes": [
+                                        "reflections"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "div",
+                            "id": "clean-trail",
+                            "is_container": false
+                        },
+                        {
                             "type": "image",
                             "has_container": true,
                             "container_class": "cleaner",
@@ -62,7 +148,7 @@
                             "type": "image",
                             "has_container": false,
                             "id": "drainer-img",
-                            "src": "./assets/images/ch-02/temp_pool_drain.png",
+                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
                             "alt": "ch02-drainer-img"
                         }
                     ]
@@ -160,7 +246,7 @@
                             "container_class": "object",
                             "container_id": "ch04-object",
                             "id": "ch04-object-img",
-                            "src": "./assets/images/temp/OL_piece_02.png",
+                            "src": "./assets/images/temp/OL_piece_02.webp",
                             "alt": "ch04-filter-img"
                         },
                         {
@@ -272,34 +358,137 @@
     },
     {
         "id": "ch06",
-        "titre": "Chapitre 06 : la chute des manches télescopiques",
-        "textes": [
-            "...",
-            "...",
-            "..."
-        ],
-        "medias": [
-            {
-                "type": "image",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
+        "titre": "Chapitre 6 : <br> Les problèmes",
+        "contenu": {
+            "blocs": [
+                    {
+                        "type": "content-container",
+                        "id": "ch06-content-container"
+                    },
+                    {
+                        "type": "textbox",
+                        "id": "ch06-text",
+                        "classes": [
+                            "text-box",
+                            "contrail-one-regular"
+                        ],
+                        "textes": [
+                        "Depuis l’arrivée des nettoyeurs automatiques sur le marché, les ventes de manches télescopiques et d'épuisettes manuelles ont chuté de façon spectaculaire. Face à la rapidité et au confort de ces nouveaux robots, les consommateurs ont massivement délaissé l'équipement traditionnel, plongeant l'industrie de l'entretien manuel dans une crise sans précédent.",
+                        "Devant l'ampleur de la polémique et la grogne des fabricants d'outils traditionnels, les représentants des nettoyeurs automatiques ont organisé une conférence de presse officielle pour se défendre. Ils y ont affirmé que leur invention ne visait pas à détruire un savoir-faire, mais simplement à libérer les propriétaires de piscines d'une corvée épuisante."
+                        ],
+                        "ids-texte": [
+                            "ch06-p1",
+                            "ch06-p2"
+                        ],
+                        "medias": [],
+                        "image-inverse": false
+                    },
+                    {
+                        "type": "imgbox",
+                        "id": "images_ch6",
+                        "classes": [
+                            "images_ch6"
+                        ],
+                        "medias": [
+                            {
+                                "type": "image",
+                                "has-container": false,
+                                "container-class": "",
+                                "container-id": "",
+                                "id": "diagramme",
+                                "src": "assets/images/ch-06/diagramme.webp",
+                                "alt": "Diagramme descend vers le bas"
+                            },
+          {
+                                "type": "image",
+                                "has-container": false,
+                                "container-class": "",
+                                "container-id": "",
+                                "id": "conseil",
+                                "src": "assets/images/ch-06/conseil_sans_fond.webp",
+                                "alt": "Conseil de personne avec des têtes de nettoyeurs"
+                            }
+                        ]
+                    }
+                ]
             }
-        ]
     },
     {
         "id": "ch07",
-        "titre": "Chapitre 07 : la solution du problème entre les manches télescopiques et les nettoyeurs automatiques",
-        "textes": [
-            "...",
-            "...",
-            "..."
-        ],
-        "medias": [
-            {
-                "type": "image",
-                "src": "assets/images/nettoyeur-automatique.webp",
-                "alt": "..."
+        "titre": "Chapitre 7 : <br> Les solutions",
+        "contenu": {
+            "blocs": [
+                    {
+                        "type": "content-container",
+                        "id": "ch07-content-container"
+                    },
+                    {
+                        "type": "textbox",
+                        "id": "ch07-text",
+                        "classes": [
+                            "text-box",
+                            "contrail-one-regular",
+                            "images_ch7"
+                        ],
+                        "textes": [
+                        "Pour apaiser les tensions grandissantes entre les partisans de l'entretien manuel et les défenseurs des robots, plusieurs rencontres de conseil ont été organisées des deux côtés. Ces discussions diplomatiques avaient un objectif clair : calmer le jeu et éviter une rupture totale dans l'industrie du nettoyage de piscines.",
+                        "Après de longues négociations, le clan des manches télescopiques et celui des nettoyeurs automatiques ont finalement trouvé un terrain d'entente. Chacun a reconnu l'utilité de l'autre : l'automatisation pour le nettoyage quotidien du fond, et les outils manuels pour les finitions précises et les recoins difficiles d'accès.",
+                        "Cette trêve semble ramener le calme autour des bassins, mais doit-on tout de même avoir peur pour la suite ? Avec des technologies toujours plus autonomes et intelligentes, l'équilibre entre l'humain et la machine reste fragile."
+                        ],
+                        "ids-texte": [
+                            "ch07-p1",
+                            "ch07-p2",
+                            "ch07-p3"
+                        ],
+                        "medias": [],
+                        "image-inverse": false
+                    },
+                    {
+                        "type": "imgbox",
+                        "id": "images_ch7",
+                        "classes": [
+                            "images_ch7"
+                        ],
+                        "medias": [
+                            {
+                                "type": "image",
+                                "has-container": false,
+                                "container-class": "",
+                                "container-id": "",
+                                "id": "rencontre",
+                                "src": "assets/images/ch-07/rencontre_01_sans_fond.webp",
+                                "alt": "Conseil de personne qui discute"
+                            },
+                    {
+                                "type": "image",
+                                "has-container": false,
+                                "container-class": "",
+                                "container-id": "",
+                                "id": "rencontre2",
+                                "src": "assets/images/ch-07/rencontre_02_sans_fond.webp",
+                                "alt": "Conseil de personne qui discute"
+                            },
+                    {
+                                "type": "image",
+                                "has-container": false,
+                                "container-class": "",
+                                "container-id": "",
+                                "id": "solution",
+                                "src": "assets/images/ch-07/acoord_sans_fond.webp",
+                                "alt": "Conseil de personne qui discute"
+                            },
+                    {
+                                "type": "image",
+                                "has-container": false,
+                                "container-class": "",
+                                "container-id": "",
+                                "id": "point-dinterrogation",
+                                "src": "assets/images/ch-07/point-dinterrogation.webp",
+                                "alt": "Conseil de personne qui discute"
+                            }
+                        ]
+                    }
+                ]
             }
-        ]
     }
 ]

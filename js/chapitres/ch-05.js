@@ -4,6 +4,7 @@ export function createMedia(chapter) {
     console.log("ch05 works");
 }
 
+export function animate() {
 const mm = gsap.matchMedia();
 
 mm.add("(prefers-reduced-motion: no-preference)", () => {
@@ -28,3 +29,4 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
     .to("#ch05-text01", { opacity: 1 }, "<30%")
     .to("#ch05-text02", { opacity: 1 }, "<60%");
 });
+}
