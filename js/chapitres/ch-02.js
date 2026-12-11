@@ -63,7 +63,7 @@ function renderMedia(media) {
     // If img has container, wrap it around
     if (media.has_container) {
         return `
-            <div class="${media.container_class}">
+            <div class="${media.container_class}" id="${media.container_id}">
                 ${img}
             </div>
         `;

@@ -111,45 +111,20 @@
                     "id": "pool-container",
                     "contenu": [
                         {
-                            "type": "div",
-                            "id": "water-layer",
-                            "is_container": true,
-                            "sous_contenu": [
-                                {
-                                    "type": "div",
-                                    "classes": [
-                                        "wave",
-                                        "wave-front"
-                                    ]
-                                },
-                                {
-                                    "type": "div",
-                                    "classes": [
-                                        "reflections"
-                                    ]
-                                }
-                            ]
-                        },
-                        {
-                            "type": "div",
-                            "id": "clean-trail",
-                            "is_container": false
-                        },
-                        {
                             "type": "image",
                             "has_container": true,
                             "container_class": "cleaner",
-                            "container_id": "",
+                            "container_id": "cleaner",
                             "id": "cleaner-img",
                             "src": "./assets/images/temp/OL_nettoyeur_vue_dessus.png",
-                            "alt": "ch02-cleaner-img"
+                            "alt": "Nettoyeur automatique"
                         },
                         {
                             "type": "image",
                             "has_container": false,
                             "id": "drainer-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
-                            "alt": "ch02-drainer-img"
+                            "src": "./assets/images/ch-02/temp_pool_drain.png",
+                            "alt": "Drain de piscine"
                         }
                     ]
                 }
@@ -158,7 +133,7 @@
     },
     {
         "id": "ch03",
-        "titre": "Chapitre 03 : <br> Les composantes du nettoyeur - le balai",
+        "titre": "Chapitre 03 : <br> Les composantes du nettoyeur <br>- le balai",
         "contenu": {
             "fond_eau": true,
             "blocs": [
@@ -175,7 +150,7 @@
                         "ch03-element"
                     ],
                     "textes": [
-                        "Le rôle du balai est de décoller mécaniquement les saletés incrustées, les algues et le biofilm collés sur les parois et le fond du bassin. En tournant à l'aide de turbines internes ou de moteurs électriques, elle agit comme un balai actif qui libère les impuretés pour qu'elles puissent être immédiatement capturées par le flux d'aspiration."
+                        "Le rôle du balai est de décoller mécaniquement les saletés incrustées, les algues et le biofilm collés sur les parois et le fond du bassin. En tournant à l'aide de turbines internes ou de moteurs électriques, il agit comme une brosse active qui libère les impuretés pour qu'elles puissent être immédiatement capturées par le flux d'aspiration."
                     ],
                     "ids_texte": [
                         "ch03-text01"
@@ -188,7 +163,7 @@
                             "container_id": "",
                             "id": "ch03-cleaner-img",
                             "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
-                            "alt": "ch03-cleaner-img"
+                            "alt": "Nettoyeur automatique"
                         }
                     ],
                     "image_inverse": false
@@ -214,8 +189,8 @@
                             "container_class": "object",
                             "container_id": "ch03-object",
                             "id": "ch03-object-img",
-                            "src": "./assets/images/temp/OL_piece_01.png",
-                            "alt": "ch03-broom-img"
+                            "src": "./assets/images/ch-03/piece_01.png",
+                            "alt": "Pièce 01 - Balai"
                         }
                     ],
                     "image_inverse": true
@@ -225,7 +200,7 @@
     },
     {
         "id": "ch04",
-        "titre": "Chapitre 04 : <br> Les composantes du nettoyeur - le filtre",
+        "titre": "Chapitre 04 : <br> Les composantes du nettoyeur <br>- le filtre",
         "contenu": {
             "fond_eau": true,
             "blocs": [
@@ -246,8 +221,8 @@
                             "container_class": "object",
                             "container_id": "ch04-object",
                             "id": "ch04-object-img",
-                            "src": "./assets/images/temp/OL_piece_02.webp",
-                            "alt": "ch04-filter-img"
+                            "src": "./assets/images/temp/OL_piece_02.png",
+                            "alt": "Pièce 02 - Filtre"
                         },
                         {
                             "type": "image",
@@ -256,7 +231,7 @@
                             "container_id": "",
                             "id": "ch04-cleaner-img",
                             "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
-                            "alt": "ch04-cleaner-img"
+                            "alt": "Nettoyeur automatique"
                         }
                     ]
                 },
@@ -284,7 +259,7 @@
     },
     {
         "id": "ch05",
-        "titre": "Chapitre 05 : les composantes d'un nettoyeur - Partie 03",
+        "titre": "Chapitre 05 : <br> les composantes d'un nettoyeur <br>- le tube",
         "contenu": {
             "fond_eau": true,
             "blocs": [
@@ -323,7 +298,7 @@
                             "container_id": "",
                             "id": "ch05-cleaner-img",
                             "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
-                            "alt": "ch05-cleaner-img"
+                            "alt": "Nettoyeur automatique"
                         },
                         {
                             "type": "image",
@@ -332,7 +307,7 @@
                             "container_id": "ch05-object",
                             "id": "ch05-tank-img",
                             "src": "./assets/images/temp/OL_filtreur.png",
-                            "alt": "ch05-tank-img"
+                            "alt": "Pièce 03 - Filtreur externe"
                         }
                     ]
                 },
