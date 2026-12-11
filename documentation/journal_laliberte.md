@@ -133,3 +133,9 @@ Je ne savais pas comment me servir d'une API externe pour pouvoir insérer des d
 
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Aucune IA n'a été utilisée de mon côté.
+
+## QA croisé (QA que j'ai fait du récit d'une autre équipe)
+
+- Dépôt testé (Dépot GitHub du récit de l'autre équipe) : [Lien vers le dépot](https://github.com/lapriseml/recit-defilant-marie-lili-emmanuel)
+- Récit testé (Site web live du récit de l'autre équipe) : [Lien vers le site web](https://lapriseml.github.io/recit-defilant-marie-lili-emmanuel/)
+- Mon rapport de tests croisés : [(le lien de l'issue « Rapport de tests : Prénom »)](https://github.com/lapriseml/recit-defilant-marie-lili-emmanuel/issues/73)
