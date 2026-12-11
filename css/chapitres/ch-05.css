@@ -75,7 +75,6 @@
 }
 
 #ch05-title {
-    opacity: 0;
     transform: translateX(-20px);
     color: var(--color-white);
 }
