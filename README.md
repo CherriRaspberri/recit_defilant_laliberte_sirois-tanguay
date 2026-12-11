@@ -7,5 +7,5 @@ Créé par Olivier Laliberté et Cédric Sirois-Tanguay
 ---
 
 ## Crédrit :
-Olivier Laliberté : Assets chapitre 2-3-5
-Cédric Sirois-Tanguay : Assets chapitre 1-6-7
+- Olivier Laliberté : Assets chapitre 2-3-5
+- Cédric Sirois-Tanguay : Assets chapitre 1-6-7
