@@ -111,35 +111,10 @@
                     "id": "pool-container",
                     "contenu": [
                         {
-                            "type": "div",
-                            "id": "water-layer",
-                            "is_container": true,
-                            "sous_contenu": [
-                                {
-                                    "type": "div",
-                                    "classes": [
-                                        "wave",
-                                        "wave-front"
-                                    ]
-                                },
-                                {
-                                    "type": "div",
-                                    "classes": [
-                                        "reflections"
-                                    ]
-                                }
-                            ]
-                        },
-                        {
-                            "type": "div",
-                            "id": "clean-trail",
-                            "is_container": false
-                        },
-                        {
                             "type": "image",
                             "has_container": true,
                             "container_class": "cleaner",
-                            "container_id": "",
+                            "container_id": "cleaner",
                             "id": "cleaner-img",
                             "src": "./assets/images/temp/OL_nettoyeur_vue_dessus.png",
                             "alt": "ch02-cleaner-img"
@@ -148,7 +123,7 @@
                             "type": "image",
                             "has_container": false,
                             "id": "drainer-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
+                            "src": "./assets/images/ch-02/temp_pool_drain.png",
                             "alt": "ch02-drainer-img"
                         }
                     ]
@@ -246,7 +221,7 @@
                             "container_class": "object",
                             "container_id": "ch04-object",
                             "id": "ch04-object-img",
-                            "src": "./assets/images/temp/OL_piece_02.webp",
+                            "src": "./assets/images/temp/OL_piece_02.png",
                             "alt": "ch04-filter-img"
                         },
                         {

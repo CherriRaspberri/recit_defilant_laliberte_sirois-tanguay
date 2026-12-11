@@ -24,7 +24,44 @@
     pointer-events: none;
     background:
         linear-gradient(to bottom, var(--color-third) 0%, rgba(11, 49, 78, 0) 90px),
-        linear-gradient(to top, var(--color-third) 0%, rgba(11, 49, 78, 0) 90px);
+        linear-gradient(to top, var(--color-fifth) 0%, rgba(11, 49, 78, 0) 90px);
+}
+
+#ch05-water-bg {
+    position: absolute;
+
+    inset: -25%;
+
+    z-index: 0;
+
+    pointer-events: none;
+
+    background-color: var(--water-bg-base-mid);
+    background-image:
+        radial-gradient(ellipse 36% 18% at 22% 26%,
+            color-mix(in srgb, var(--water-bg-core) 78%, transparent) 0%,
+            color-mix(in srgb, var(--water-bg-bright) 25%, transparent) 45%,
+            color-mix(in srgb, var(--water-bg-bright) 0%, transparent) 72%),
+        radial-gradient(ellipse 42% 20% at 74% 32%,
+            color-mix(in srgb, var(--water-bg-bright) 72%, transparent) 0%,
+            color-mix(in srgb, var(--water-bg-mid) 22%, transparent) 48%,
+            color-mix(in srgb, var(--water-bg-mid) 0%, transparent) 74%),
+        radial-gradient(ellipse 48% 24% at 48% 68%,
+            color-mix(in srgb, var(--water-bg-core) 75%, transparent) 0%,
+            color-mix(in srgb, var(--water-bg-primary, var(--water-bg-bright)) 24%, transparent) 46%,
+            color-mix(in srgb, var(--water-bg-bright) 0%, transparent) 72%),
+        radial-gradient(ellipse 30% 16% at 82% 76%,
+            color-mix(in srgb, var(--water-bg-bright) 65%, transparent) 0%,
+            color-mix(in srgb, var(--water-bg-bright) 0%, transparent) 70%),
+        radial-gradient(ellipse 32% 16% at 18% 78%,
+            color-mix(in srgb, var(--water-bg-mid) 60%, transparent) 0%,
+            color-mix(in srgb, var(--water-bg-mid) 0%, transparent) 70%),
+        linear-gradient(155deg,
+            var(--water-bg-base-mid) 0%,
+            var(--water-bg-base-light) 50%,
+            var(--water-bg-base-dark) 100%);
+    /* Added a brightness filter to make it look like the water is deeper */
+    filter: blur(7px) contrast(1.32) brightness(0.3);
 }
 
 #ch05-text-container {
@@ -40,12 +77,17 @@
 #ch05-title {
     opacity: 0;
     transform: translateX(-20px);
+    color: var(--color-white);
+}
+
+#ch05-textbox {
+    height: 300px;
 }
 
 #ch05-text01 {
-    opacity: 0;
+    color: var(--color-white);
 }
 
 #ch05-text02 {
-    opacity: 0;
+    color: var(--color-white);
 }
