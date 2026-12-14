@@ -26,6 +26,7 @@ function renderBlock(block) {
         return renderTextbox(block);
     }
 
+    // If imgbox, render images
     if (block.type === "imgbox") {
         return renderImgbox(block);
     }

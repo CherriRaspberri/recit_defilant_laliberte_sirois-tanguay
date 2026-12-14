@@ -13,7 +13,7 @@ import * as ch07 from "./chapitres/ch-07.js";
 import { createNavigation } from "./navigation.js";
 import { createProgressBar } from "./navigation.js";
 
-const chapterModules = [ ch01, ch02, ch03, ch04, ch05, ch06, ch07 ];
+const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06, ch07];
 
 // #region Vue implementation 
 
@@ -124,7 +124,7 @@ function createWeatherWidget(temp, rain) {
 
 // Loads chapters contents from json file
 async function loadChapters() {
-    const response = await fetch("../data/data.json");
+    const response = await fetch("./data/data.json");
     const chaptersList = response.json();
     return chaptersList;
 }
@@ -165,19 +165,16 @@ async function init() {
     const recit = document.getElementById("recit");
     // Adds every chapter in the recit
     let chaptersListHTML = chapters.map((chapter, index) => {
-        if (chapter.id === "ch02" || chapter.id === "ch03" || chapter.id === "ch04" || chapter.id === "ch05") {
-            return createChapter(chapter, chapterModules[index]);
-        }
+        return createChapter(chapter, chapterModules[index]);
     }).join('');
 
     recit.insertAdjacentHTML("beforeend", chaptersListHTML);
 
     // For each chapter, animates it
     chapters.forEach((chapter, index) => {
-        if (chapter.id === "ch02" || chapter.id === "ch03" || chapter.id === "ch04") {
-            const chapterElement = document.getElementById(chapter.id);
-            chapterModules[index].animate();
-        }
+        const chapterElement = document.getElementById(chapter.id);
+        chapterModules[index].animate();
+
     });
 
     // Weather widget creation
