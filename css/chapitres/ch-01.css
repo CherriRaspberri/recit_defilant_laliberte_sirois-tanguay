@@ -81,7 +81,7 @@
 #ch01-title {
   color: #101010;
   transform: translateX(-20px);
-  padding: 2%;
+  padding: 3%;
 }
 
 /* Boîte du texte à gauche de la télévision */
@@ -104,6 +104,7 @@
   width: 100%;
   max-width: 100%;
   margin: 0;
+  padding: 5%;
 }
 
 #ch01-p2,

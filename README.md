@@ -13,4 +13,8 @@ Créé par Olivier Laliberté et Cédric Sirois-Tanguay
   - Chapitre 03 : nettoyeur automatique (vue 3/4) + balai
   - Chapitre 04 : nettoyeur automatique (vue 3/4) + filtre
   - CHapitre 05 : nettoyeur automatique (vue 3/4) + filtreur externe
-- Cédric Sirois-Tanguay : Assets chapitre 1-6-7
+- Cédric Sirois-Tanguay : <br>
+  Assets :
+  - Chapitre 01 : nettoyeur (vue de coté) + personne nettoye la piscine + personnage ouvrant un balais + télévision
+  - Chapitre 06 : diagramme + conseil
+  - Chapitre 07 : rencontre balais + rencontre nettoyeur + poigner de main + le point t'intérogation
