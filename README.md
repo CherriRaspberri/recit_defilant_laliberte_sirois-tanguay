@@ -7,7 +7,7 @@ Créé par Olivier Laliberté et Cédric Sirois-Tanguay
 ---
 
 ## Crédits :
-- Olivier Laliberté :
+- Olivier Laliberté : <br>
   Assets :
   - Chapitre 02 : nettoyeur automatique (vue de haut) + drain
   - Chapitre 03 : nettoyeur automatique (vue 3/4) + balai
