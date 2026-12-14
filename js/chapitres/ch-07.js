@@ -50,19 +50,7 @@ export function createMedia(chapter) {
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate() {
-gsap.registerPlugin(ScrollTrigger);
-
-  // État initial : amplitudes marquées pour un mouvement bien visible
-  gsap.set("#ch07-title", { opacity: 1, y: 0 });
-  gsap.set("#ch07-p1, #ch07-p2, #ch07-p3", { opacity: 0, y: 35 });
-
-  gsap.set("#rencontre2", { opacity: 0, x: -180, scale: 0.72, rotation: -8 });
-  gsap.set("#rencontre", { opacity: 0, x: 180, scale: 0.72, rotation: 8 });
-  gsap.set("#solution", { opacity: 0, y: 120, scale: 0.55, rotation: -6 });
-  gsap.set("#point-dinterrogation", { opacity: 0, y: 160, scale: 0.35, rotation: -28 });
-
-  const tlCh07 = gsap.timeline({
-    gsap.registerPlugin(ScrollTrigger);
+  gsap.registerPlugin(ScrollTrigger);
 
   // État initial : amplitudes marquées pour un mouvement bien visible
   gsap.set("#ch07-title", { opacity: 1, y: 0 });
