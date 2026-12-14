@@ -40,6 +40,7 @@ export function createMedia(chapter) {
 // section : l'élément <section> de ce chapitre.
 export function animate() {
 gsap.registerPlugin(ScrollTrigger);
+gsap.registerPlugin(ScrollTrigger);
 
   // État initial : tout est invisible
   gsap.set("#ch06-title", { opacity: 0, y: -20 });
