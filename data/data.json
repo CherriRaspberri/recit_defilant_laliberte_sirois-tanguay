@@ -116,7 +116,7 @@
                             "container_class": "cleaner",
                             "container_id": "cleaner",
                             "id": "cleaner-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_dessus.png",
+                            "src": "./assets/images/ch-02/nettoyeur_vue_dessus.webp",
                             "alt": "Nettoyeur automatique"
                         },
                         {
@@ -306,7 +306,7 @@
                             "container_class": "object",
                             "container_id": "ch05-object",
                             "id": "ch05-tank-img",
-                            "src": "./assets/images/temp/OL_filtreur.png",
+                            "src": "./assets/images/ch-05/exterior_filter.webp",
                             "alt": "Pièce 03 - Filtreur externe"
                         }
                     ]
