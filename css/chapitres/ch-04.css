@@ -147,10 +147,10 @@
 
 /* Centered origin point (prepped for animations) */ 
 #ch04-object-img {
+    max-width: 400px;
     transform-origin: 50% 50%;
     display: block;
 
-    transform: scale(0.5);
 
     opacity: 0;
 }

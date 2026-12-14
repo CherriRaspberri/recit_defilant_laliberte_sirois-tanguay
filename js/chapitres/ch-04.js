@@ -282,7 +282,7 @@ export function animate() {
             })
             // Moves filter a bit to the right
             .to("#ch04-object-img", {
-                x: 50,
+                x: 40,
                 ease: "power4.out"
             }, "<")
             .to("#ch04-object-highlight", {
