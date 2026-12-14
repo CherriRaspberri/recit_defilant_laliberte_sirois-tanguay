@@ -6,6 +6,11 @@ Créé par Olivier Laliberté et Cédric Sirois-Tanguay
 - [Lien storyboard figma](https://www.figma.com/design/eXdVAaMqdKMf5feuMLG565/storyboard_recit_defilant?node-id=0-1&p=f&t=Cko8dBDPkyryK1H7-0)
 ---
 
-## Crédrit :
-- Olivier Laliberté : Assets chapitre 2-3-5
+## Crédits :
+- Olivier Laliberté :
+  Assets :
+  - Chapitre 02 : nettoyeur automatique (vue de haut) + drain
+  - Chapitre 03 : nettoyeur automatique (vue 3/4) + balai
+  - Chapitre 04 : nettoyeur automatique (vue 3/4) + filtre
+  - CHapitre 05 : nettoyeur automatique (vue 3/4) + filtreur externe
 - Cédric Sirois-Tanguay : Assets chapitre 1-6-7
