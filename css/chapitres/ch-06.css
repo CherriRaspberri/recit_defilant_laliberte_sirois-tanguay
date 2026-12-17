@@ -159,31 +159,50 @@
 /*Mobile*/
 @media (max-width: 600px) {
   #ch06 #ch06-text-container {
-    padding: 3vh 15% 0 5%; 
+    padding: 3vh 18px 0 18px;
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    box-sizing: border-box;
   }
 
   #ch06 #ch06-title h2 {
     font-size: 2.1rem;
+    padding: 4vh 0 8px 0;
+    text-align: center;
   }
 
   #ch06 #ch06-text {
     min-height: 220px;
+    padding-top: 10px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
   }
 
   #ch06 #ch06-p1,
   #ch06 #ch06-p2 {
     font-size: 1.25rem;
     line-height: 1.35;
+    padding-top: 6px;
+    margin: 4px 0;
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
   }
 
   #ch06 .gros-mais {
     font-size: 5.5rem;
+    padding-bottom: 20vh;
   }
 
   #ch06 .images_ch6 {
-    top: 71%;
-    left: 46%;
-    width: 84vw;
-    height: 40vh;
+    top: 72%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 96vw;
+    height: 50vh;
+    object-fit: contain;
+    padding-bottom: 20vh;
   }
 }
