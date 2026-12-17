@@ -220,7 +220,7 @@ export function animate() {
                 ease: "sine.out"
             })
             .to("#ch05-cleaner-img", {
-                x: -1000,
+                x: -1500,
                 ease: "sine.out"
             }, "<")
             // Yellow circle popping out behind the filter
