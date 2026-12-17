@@ -12,12 +12,12 @@
 /* Conteneur agrandi et centré pour les images */
 .images_ch7 {
   position: absolute;
-  top: 67%;
-  left: 50%;
+  top: 68%;
+  left: 48%;
   transform: translate(-50%, -50%);
-  width: 90vw;
-  max-width: 1400px;
-  height: 58vh;
+  width: 82vw;
+  max-width: 1200px;
+  height: 48vh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -33,12 +33,11 @@
 
 #ch07-text-container {
   width: 100%;
-  padding: 0 5%;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 2%;
+  padding: 1.5% 14% 0 10%;
 }
 
 #ch07-title {
@@ -52,31 +51,31 @@
 #ch07-text {
   position: relative;
   overflow: hidden;
-  width: 88% ;
-  max-width: 1300px ;
+  width: 78%;
+  max-width: 960px;
   margin: 0 auto;
-  min-height: 170px;
+  min-height: 140px;
   z-index: 15;
 }
 
-/* Paragraphes blancs et centrés, calibrés pour tenir sur 3-4 lignes */
+/* Paragraphes blancs et centrés, calibrés pour tenir entre le titre et l'image */
 #ch07-p1,
 #ch07-p2,
 #ch07-p3 {
-  color: #FFFFFF ;
-  font-size: 1.9rem;
+  color: #FFFFFF;
+  font-size: 1.45rem;
   line-height: 1.3;
-  text-align: center ;
-  width: 100% ;
-  max-width: 100% ;
-  margin: 0 ;
+  text-align: center;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
 }
 
 /* Force p2 et p3 à rester empilés exactement sur p1 */
 #ch07-p2,
 #ch07-p3 {
-  position: absolute ;
-  top: 0 ;
+  position: absolute;
+  top: 0;
   left: 0;
 }
 
@@ -134,10 +133,10 @@
 /*Mobile*/
 @media (max-width: 600px) {
   #ch07 #ch07-text-container {
-    padding: 3vh 18px 0 18px;
+    padding: 3vh 28px 0 28px;
     width: 100%;
     max-width: 100%;
-    text-align: center;
+    text-align: justify;
     box-sizing: border-box;
   }
 
@@ -155,26 +154,34 @@
     margin: 0 auto;
   }
 
-  #ch07 #ch07-p1,
-  #ch07 #ch07-p2 {
-    font-size: 1.25rem;
+  #ch07 #ch07-p1{
+  font-size: 1.25rem;
     line-height: 1.35;
-    padding-top: 6px;
+    padding: 6px 14px 0 14px;
     margin: 4px 0;
     width: 100%;
     max-width: 100%;
-    text-align: center;
+    text-align: justify;
+  }
+  #ch07 #ch07-p2 {
+    font-size: 1.1rem;
+    line-height: 1.35;
+    padding: 6px 14px 0 14px;
+    margin: 4px 0;
+    width: 100%;
+    max-width: 100%;
+    text-align: justify;
   }
 
   #ch07 #ch07-p3,
   #ch07 #ch07-text p:not(#ch07-p1):not(#ch07-p2) {
     font-size: 1.25rem;
     line-height: 1.35;
-    padding-top: 6px;
+    padding: 6px 14px 0 14px;
     margin: 4px 0;
     width: 100%;
     max-width: 100%;
-    text-align: center;
+    text-align: justify;
   }
 
   #ch07 .gros-mais {
