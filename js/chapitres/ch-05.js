@@ -1,5 +1,7 @@
 // Olivier Laliberte 2026
 
+// #region HTML elements creation
+// Creates every element based on JSON
 export function createMedia(chapter) {
     // Fetches every block inside JSON object
     const blocks = chapter.contenu.blocs;
@@ -18,6 +20,8 @@ export function createMedia(chapter) {
     `;
 }
 
+// Renders blocks individually
+// Renders differently depending on what type of block it is
 function renderBlock(block) {
     // If textbox, render text
     if (block.type === "textbox") {
@@ -50,6 +54,7 @@ function renderTextbox(block) {
     `;
 }
 
+// Renders the images container
 function renderImgbox(block) {
     const classes = (block.classes).join(' ');
     return `
@@ -60,6 +65,7 @@ function renderImgbox(block) {
     `;
 }
 
+// Renders an image with its container
 function renderMedia(media, blockID) {
     // Creates img with info given from JSON
     const img = `<img src="${media.src}" id="${media.id}" alt="${media.alt}">`;
@@ -95,11 +101,34 @@ function renderMedia(media, blockID) {
     // If no container, return just the img
     return img;
 }
+// #endregion
 
 export function animate() {
     const mm = gsap.matchMedia();
 
-    mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // Background animation (idle) :
+    // Moves the gradients to create a wave animation
+    mm.add("(prefers-reduced-motion: no-preference)", () => { 
+        gsap.timeline({ repeat: -1, yoyo: true })
+            .to("#ch05-water-bg", {
+                xPercent: 8,
+                yPercent: -5,
+                rotation: 3.5,
+                scale: 1.09,
+                duration: 4.2,
+                ease: "sine.inOut"
+            })
+            .to("#ch04-water-bg", {
+                xPercent: -7,
+                yPercent: 6,
+                rotation: -3,
+                scale: 1.03,
+                duration: 4.5,
+                ease: "sine.inOut"
+            });
+    });
+
+    mm.add("(max-width: 767px) and (prefers-reduced-motion: no-preference)", () => { 
         // #region SplitText extension
         // SplitText extension
         // Used for title animation
@@ -125,13 +154,16 @@ export function animate() {
         let titleHasPlayed = false;
         // #endregion
 
+        // #region ScrollTrigger
+        // - Pins the chapter for 4000 px to let the animations play out in the timeline properly
+        // - Has an update trigger : when it reaches 10% of its completion, trigger
         const tlCh05 = gsap.timeline({
             scrollTrigger: {
                 trigger: "#ch05",
                 pin: true,
                 scrub: 1,
                 start: "top top",
-                end: "+=2000",
+                end: "+=4000",
                 // Check : self.progress is a nb between 0 and 1; depending on the user actions, it either plays normally or in reverse.
                 onUpdate: (self) => {
                     if (self.progress >= 0.1 && !titleHasPlayed) {
@@ -145,5 +177,62 @@ export function animate() {
                 }
             }
         });
+        // #endregion
+    
+    
+    });
+
+    mm.add("(min-width: 768px) and (prefers-reduced-motion: no-preference)", () => {
+        // #region SplitText extension
+        // SplitText extension
+        // Used for title animation
+        const splitTitle = SplitText.create("#ch05-title", {
+            type: "words, chars"
+        });
+
+        // Automatic title animation
+        // - The title appears automatically. Its animation timeline is not controlled by scroll.
+        // - Appears smoothly and stays for the entire chapter
+        const titleAnimation = gsap.from(splitTitle.chars,
+            {
+                opacity: 0,
+                x: 20,
+                duration: 1,
+                ease: "power2.out",
+                stagger: 0.04,
+                paused: true
+            }
+        )
+
+        // Bool : checks if title animation has played or not
+        let titleHasPlayed = false;
+        // #endregion
+
+        // #region ScrollTrigger
+        // - Pins the chapter for 4000 px to let the animations play out in the timeline properly
+        // - Has an update trigger : when it reaches 10% of its completion, trigger
+        const tlCh05 = gsap.timeline({
+            scrollTrigger: {
+                trigger: "#ch05",
+                pin: true,
+                scrub: 1,
+                start: "top top",
+                end: "+=4000",
+                // Check : self.progress is a nb between 0 and 1; depending on the user actions, it either plays normally or in reverse.
+                onUpdate: (self) => {
+                    if (self.progress >= 0.1 && !titleHasPlayed) {
+                        titleAnimation.play();
+                        titleHasPlayed = true;
+                    }
+                    else if (self.progress < 0.1 && titleHasPlayed) {
+                        titleAnimation.reverse();
+                        titleHasPlayed = false;
+                    }
+                }
+            }
+        });
+        // #endregion
+
+
     });
 }

@@ -18,17 +18,7 @@ const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06, ch07];
 // #region Vue implementation 
 
 //---
-// Vue component implementation - Navigation bar - Olivier Laliberté - 2026
 
-// Fetches every chapter in HTML document
-const chaptersList = document.querySelectorAll(".chapter");
-// Creates an array made of all chapters 
-// Every chapter comes with their chapter id and title
-const chaptersArray = Array.from(chaptersList).map((section) => ({
-    id: section.id
-}));
-
-//---
 // API fetch and implementation - Olivier Laliberté - 2026
 
 // Creates URL to try to fetch
@@ -118,6 +108,8 @@ function createWeatherWidget(temp, rain) {
 }
 // #endregion 
 
+//---
+
 // #region Chapter creation
 // 
 
@@ -186,6 +178,17 @@ async function init() {
     window.nav = createNavigation(navChaptersList);
     // Adds progression bar in the project
     window.nav = createProgressBar();
+
+    // Mobile menu button creation 
+    // Fetches mobile elements
+    const mobileBtn = document.getElementById("mobile-menu-toggle");
+    const mobileMenu = document.getElementById("mobile-menu");
+    // Event listener : adds or removes a class to the mobile list
+    mobileBtn.addEventListener("click", () => {
+        // Checks if mobileBtn has a class named 'is-open'
+        const isOpen = mobileBtn.classList.toggle("is-open");
+        mobileMenu.classList.toggle("is-open", isOpen);
+    });
 
     // Refreshes scrollTriggers 
     ScrollTrigger.refresh();
