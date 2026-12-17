@@ -19,6 +19,9 @@ Créé par Olivier Laliberté et Cédric Sirois-Tanguay
   - Chapitre 06 : diagramme + conseil
   - Chapitre 07 : rencontre balais + rencontre nettoyeur + poigner de main + le point t'intérogation
 
+- API : <br>
+  - Open meteo : https://open-meteo.com
+
 ## Où trouver quoi
 
 | Élément | Chapitre | Fichier et ligne | Qui |
