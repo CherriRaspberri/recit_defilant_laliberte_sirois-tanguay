@@ -287,6 +287,24 @@ h2 {
 
 /* #endregion */
 
+/* #region media queries - Olivier Laliberté */
+
+@media screen and (max-width: 767px) {
+    .pool-weather-widget {
+        position: fixed;
+
+        max-width: 300px;
+        max-height: 200px;
+    }
+
+    .pool-weather-icon {
+    width: 50px;
+    height: 50px;
+}
+}
+
+/* #endregion */
+
 .progression {
     position: fixed;
     inset: 0 0 auto 0;
