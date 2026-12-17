@@ -133,7 +133,7 @@
     },
     {
         "id": "ch03",
-        "titre": "Chapitre 03 : <br> Les composantes du nettoyeur <br>- le balai",
+        "titre": "Chapitre 03 : Les composantes d'un nettoyeur - le balai",
         "contenu": {
             "fond_eau": true,
             "blocs": [
@@ -200,7 +200,7 @@
     },
     {
         "id": "ch04",
-        "titre": "Chapitre 04 : <br> Les composantes du nettoyeur <br>- le filtre",
+        "titre": "Chapitre 04 : Les composantes d'un nettoyeur - le filtre",
         "contenu": {
             "fond_eau": true,
             "blocs": [
@@ -259,7 +259,7 @@
     },
     {
         "id": "ch05",
-        "titre": "Chapitre 05 : <br> les composantes d'un nettoyeur <br>- le tube",
+        "titre": "Chapitre 05 : les composantes d'un nettoyeur - le filtre externe",
         "contenu": {
             "fond_eau": true,
             "blocs": [
@@ -276,7 +276,7 @@
                         "ch05-element"
                     ],
                     "textes": [
-                        "Le tube connecté au filtre sert de conduit de transport étanche. Pour les nettoyeurs hydrauliques reliés à la filtration de la piscine, il achemine la saleté et l'eau pompée directement vers le système de filtration principal. Sur certains modèles, il guide également le mouvement du robot en lui permettant de se déplacer librement dans toutes les zones du bassin sans entrave."
+                        "Lorsqu'un nettoyeur de piscine automatique est relié au circuit de filtration externe (souvent un modèle hydraulique ou à pression), il utilise la succion ou le refoulement de la pompe de la piscine pour se déplacer. L'eau aspirée par l'appareil transporte les feuilles, le sable et les débris directement vers le préfiltre de la pompe, puis vers le filtre principal de la piscine. Ainsi, la filtration externe retient les saletés avant de renvoyer une eau propre dans le bassin."
                     ],
                     "ids_texte": [
                         "ch05-text01"
@@ -305,7 +305,7 @@
                             "has_container": true,
                             "container_class": "object",
                             "container_id": "ch05-object",
-                            "id": "ch05-tank-img",
+                            "id": "ch05-object-img",
                             "src": "./assets/images/ch-05/exterior_filter.webp",
                             "alt": "Pièce 03 - Filtreur externe"
                         }
@@ -320,7 +320,7 @@
                         "ch05-element"
                     ],
                     "textes": [
-                        "Extrudé à partir de polyéthylène ou d'éthylène-acétate de vinyle (EVA), le tuyau flexible est conçu avec une structure annelée. Cette alternance de sections rigides et de zones souples lui confère à la fois une haute résistance à l'écrasement, une grande flexibilité pour éviter les nœuds, et une flottabilité neutre ou une résistance accrue aux UV selon qu'il s'agit d'un robot hydraulique ou électrique."
+                        "Ce fonctionnement permet de soulager le panier de l'appareil lui-même, car les débris sont traités par le système de filtration centralisé. En contrepartie, le filtre principal de la piscine se colmate plus rapidement et demande un nettoyage ou un lavage à contre-courant plus fréquent."
                     ],
                     "ids_texte": [
                         "ch05-text02"

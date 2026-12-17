@@ -179,7 +179,74 @@ export function animate() {
         });
         // #endregion
     
-    
+        // Text setup 
+        gsap.set("#ch05-textbox-01", {
+            opacity: 0
+        });
+        gsap.set("#ch05-textbox-02", {
+            opacity: 0
+        });
+
+        // Images setup 
+        gsap.set("#ch05-object-img", {
+            scale: 7.5,
+            x: window.innerWidth  
+        });
+        gsap.set("#ch05-cleaner-img", {
+            scale: 0.5,
+            x: -75
+        });
+
+        // Mobile animation timeline
+        tlCh05
+            // Step 1 : first text appear + filter appear
+            // Shows first text
+            .to("#ch05-textbox-01", {
+                opacity: 1
+            })
+            // Filter appears
+            .to("#ch05-object-img", {
+                x: -50,
+                ease: "sine.out"
+            })
+            // Hides first text
+            .to("#ch05-textbox-01", {
+                opacity: 0
+            })
+            // Step 2 : Objects move up or leave space for the other text
+            .to("#ch05-object-img", {
+                x: -150,
+                y: -50,
+                ease: "sine.out"
+            })
+            .to("#ch05-cleaner-img", {
+                x: -1000,
+                ease: "sine.out"
+            }, "<")
+            // Yellow circle popping out behind the filter
+            .to("#ch05-object-highlight", {
+                x: -150,
+                y: -50,
+                ease: "power4.out"
+            })
+            .fromTo(
+                "#ch05-object-highlight",
+                {
+                    scale: 0.2,
+                    opacity: 0
+                },
+                {
+                    scale: 1,
+                    opacity: 0.95,
+                    duration: 0.22,
+                    ease: "back.out(2.2)"
+                },
+                ">"
+            )
+            // Text 02 appears
+            .to("#ch05-textbox-02", {
+                opacity: 1
+            })
     });
 
     mm.add("(min-width: 768px) and (prefers-reduced-motion: no-preference)", () => {
@@ -233,6 +300,70 @@ export function animate() {
         });
         // #endregion
 
+        // Text setup 
+        gsap.set("#ch05-textbox-01", {
+            opacity: 0
+        });
+        gsap.set("#ch05-textbox-02", {
+            opacity: 0
+        });
+
+        // Images setup 
+        gsap.set("#ch05-object-img", {
+            scale: 1.2,
+            x: window.innerWidth  
+        });
+
+        // Desktop animation timeline
+        tlCh05
+            // Step 1 : first text appear + filter appear
+            // Shows first text
+            .to("#ch05-textbox-01", {
+                opacity: 1
+            })
+            // Filter appears
+            .to("#ch05-object-img", {
+                x: 0,
+                ease: "sine.out"
+            })
+            // Hides first text
+            .to("#ch05-textbox-01", {
+                opacity: 0
+            })
+            // Step 02 : Objects move up or leave space for the other text
+            .to("#ch05-object-img", {
+                x: -200,
+                y: -50,
+                ease: "sine.out"
+            })
+            .to("#ch05-cleaner-img", {
+                x: -1000,
+                ease: "sine.out"
+            }, "<")
+            // Yellow circle popping out behind the filter
+            .to("#ch05-object-highlight", {
+                x: -200,
+                y: -50,
+                ease: "power4.out"
+            })
+            .fromTo(
+                "#ch05-object-highlight",
+                {
+                    scale: 0.2,
+                    opacity: 0
+                },
+                {
+                    scale: 1,
+                    opacity: 0.95,
+                    duration: 0.22,
+                    ease: "back.out(2.2)"
+                },
+                ">"
+            )
+            // Step 03 : text 02 appears
+            .to("#ch05-textbox-02", {
+                opacity: 1
+            });
 
     });
 }

@@ -145,12 +145,11 @@
     z-index: 1;
 }
 
-/* Centered origin point (prepped for animations) */ 
+/* Centered origin point */ 
 #ch04-object-img {
     max-width: 400px;
     transform-origin: 50% 50%;
     display: block;
-
 
     opacity: 0;
 }
@@ -174,7 +173,7 @@
 }
 /* #endregion */
 
-/* #region Media queries */
+/* #region media queries */
 
 /* Mobile mode */
 @media screen and (max-width: 767px) {
@@ -196,11 +195,13 @@
         font-size: 1.25em;
     }
 
+    /* Aligns all of the ch04 content */
     #ch04-content-container {
         flex-direction: column;
         width: 100%;
     }
 
+    /* Widens the imgbox so it takes 100% of the parent's width */
     #ch04-imgbox {
         width: 100%;
     }
@@ -210,6 +211,7 @@
         top: 20%;
     }
 
+    /* Aligns text and resizes it */
     #ch04-textbox {
         font-size: 0.75em;
         width: 100%;
