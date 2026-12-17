@@ -46,6 +46,7 @@ export function createNavigation(chapterList) {
   }).mount("#chapter-navigation");
 }
 
+//Barre de Progression
 export function createProgressBar() {
   return Vue.createApp({
 

@@ -27,8 +27,8 @@ Le récit commence avec une courte histoire de l'évolution du nettoyeur. De sa 
 | 3 | La construction du nettoyeur (pt. 01) | Le nettoyeur est épinglé au milieu de l'écran et sa coque se retire, laissant accès à une première pièce qui se détache. Du texte explicatif est affiché. Un tapis roulant passe en dessous de la pièce retirée. La pièce et le tapis roulant disparaissent en même temps que le texte. | Objets défilants au scroll et sticky par certains moments. | Anime.js, JSAP + ScrollTrigger | Section épinglée, images en calques | Olivier |
 | 4 | La construction du nettoyeur (pt. 02) | Le nettoyeur est épinglé au milieu de l'écran et sa coque est retirée, laissant accès à une deuxième pièce qui se détache. Du texte explicatif est affiché. | Objets défilants au scroll et sticky par certains moments. | Anime.js, JSAP + ScrollTrigger | Images en calques | Olivier |
 | 5 | La construction du nettoyeur (pt. 03) | Le nettoyeur est épinglé au milieu de l'écran et sa coque est retirée, laissant accès à une pièce qui se détache. Du texte explicatif est affiché. Vu que c'est la dernière pièce, toutes les pièces reviennent dans le nettoyeur. | Objets défilants au scroll et sticky par certains moments. | Anime.js, JSAP + ScrollTrigger | Images en calques | Olivier |
-| 6 | Le dilemme socio-économique | Cette partie est pour montrer que l'évolution peut faire avancer la société tout en nuissant d'autre part de cette société. | Objet ou mot intéragi au défilement | Objets défilemetn et Anime.js | image en calque | Cédric |
-| 7 | Conclusion et question de fermeture | Il sert à fermer l'histoire et ouvrir sur un autre question a la fin pour avoir un penser après utilisation. | Objet ou mot intéragi au défilement | Objets défilemetn et Anime.js | image en calque | Cédric |
+| 6 | Le dilemme socio-économique | Cette partie est pour montrer que l'évolution peut faire avancer la société tout en nuissant d'autre part de cette société. | Un gros MAIS appait avant tout et le texte apparati apès | Objets défilemetn et Anime.js | image en calque | Cédric |
+| 7 | Conclusion et question de fermeture | Il sert à fermer l'histoire et ouvrir sur un autre question a la fin pour avoir un penser après utilisation. | Objet et mots intéragi au défilement | Objets défilemetn et Anime.js | image en calque | Cédric |
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
 
@@ -40,10 +40,10 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Chapitres 2 - 3 - 4 - 5 | Olivier | Contenu, intégration, animations |
 | Média animable (nettoyeur + pièces) : Image en calques | Olivier | Préparation et intégration |
 | Média animable (Piscine) : Image en calques | Olivier | Préparation et intégration |
-| Composant Vue : navigateur de chapitres | Cédric : Barre de progression | Olivier : Navigation |
-| *Fetch* externe et dataviz | Olivier | |
-| Chargement des chapitres (JSON) | Cédric | |
-| Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
+| Composant Vue : navigateur de chapitres | Olivier et Cédric | Olivier : Navigation Cédric : Barre de progression |
+| *Fetch* externe et dataviz | Olivier | Aller chercher les informations externe du site |
+| Chargement des chapitres (JSON) | Olivier | Faire que le html apparait avec JSON |
+| Structure commune (HTML, CSS de base, mise en page) | Ensemble | Créer et placer les éléments au bon endroit |
 | Extension GSAP : SplitText : chapitres 2 - 3 - 4 - 5 | Olivier | Effet de glissade sur le texte |
 | Extension GSAP : ScrambleText : chapitres 3 - 4 - 5 | Olivier | Effet de scramble sur le texte lors de la découverte des chapitres |
 | Extension GSAP : MotionPath : chapitres 3 - 4 - 5 | Olivier | Effet de déplacement à des points précis avec les composantes du nettoyeur  |
