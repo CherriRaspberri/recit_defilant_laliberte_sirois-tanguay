@@ -136,7 +136,7 @@
 }
 
 /* Centered image and highlight */ 
-#ch03-object {
+#ch04-object {
     position: relative;
     display: flex;
     align-items: center;
@@ -203,6 +203,17 @@
 
     #ch04-imgbox {
         width: 100%;
+    }
+
+    #ch04-object-highlight {
+        left: 10%;
+        top: 20%;
+    }
+
+    #ch04-textbox {
+        font-size: 0.75em;
+        width: 100%;
+        gap: 0;
     }
 }
 /* #endregion */

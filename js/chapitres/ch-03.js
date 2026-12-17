@@ -161,8 +161,6 @@ export function animate() {
 
     // #region Mobile timeline
     mm.add("(max-width: 767px) and (prefers-reduced-motion: no-preference)", () => {
-        
-        
         // #region SplitText extension
         // Used for title animation
         const splitTitle = SplitText.create("#ch03-title", {
