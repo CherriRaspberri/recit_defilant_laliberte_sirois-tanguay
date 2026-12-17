@@ -230,6 +230,14 @@ export function animate() {
             y: -250
         });
 
+        // Text setup
+        gsap.set("#ch04-text01", {
+            opacity: 0
+        });
+        gsap.set("#ch04-text02", {
+            opacity: 0
+        });
+
         // Mobile animation timeline
         tlCh04
             // Step 1 : cleaner sinks at the bottom of the screen
@@ -392,6 +400,14 @@ export function animate() {
 
         // Fetches top of screen to setup sinking animation
         getTopScreen();
+
+        // Text setup
+        gsap.set("#ch04-text01", {
+            opacity: 0
+        });
+        gsap.set("#ch04-text02", {
+            opacity: 0
+        });
 
         // Desktop animation timeline
         tlCh04

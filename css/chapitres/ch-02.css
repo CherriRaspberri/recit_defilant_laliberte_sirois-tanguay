@@ -44,8 +44,6 @@
 #ch02-textbox p {
     max-width: 300px;
     text-align: justify;
-
-    opacity: 0;
 }
 
 /* #endregion */

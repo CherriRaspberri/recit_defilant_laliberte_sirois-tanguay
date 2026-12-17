@@ -220,6 +220,13 @@ export function animate() {
         gsap.set("#ch03-object-img", {
             scale: 0.2
         });
+        // Text setup
+        gsap.set("#ch03-text01", {
+            opacity: 0
+        });
+        gsap.set("#ch03-text02", {
+            opacity: 0
+        });
 
         // Mobile animation timeline
         tlCh03.to("#ch03-cleaner-img", {
@@ -344,6 +351,13 @@ export function animate() {
         gsap.set("#ch03-object-img", {
             scale: 0.5
         })
+        // Text setup
+        gsap.set("#ch03-text01", {
+            opacity: 0
+        });
+        gsap.set("#ch03-text02", {
+            opacity: 0
+        });
 
         // Desktop nimation timeline
         tlCh03

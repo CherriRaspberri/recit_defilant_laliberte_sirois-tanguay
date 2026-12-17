@@ -157,6 +157,17 @@ export function animate() {
             });
         // #endregion
 
+        // Texts setup
+        gsap.set("#ch02-text01", {
+            opacity: 0
+        });
+        gsap.set("#ch02-text02", {
+            opacity: 0
+        });
+        gsap.set("#ch02-text03", {
+            opacity: 0
+        });
+
         // #region Animation timelines
         // Cleaner animation : goes from left to right for the duration of the timeline
         tlCh02.fromTo("#cleaner",

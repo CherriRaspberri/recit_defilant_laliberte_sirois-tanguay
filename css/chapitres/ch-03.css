@@ -118,8 +118,6 @@
 #ch03-text01,
 #ch03-text02 {
     position: relative;
-
-    opacity: 0;
     transform: translateZ(0);
 
     z-index: 5;
