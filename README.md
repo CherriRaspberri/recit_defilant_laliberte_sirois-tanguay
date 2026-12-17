@@ -13,8 +13,6 @@ Créé par Olivier Laliberté et Cédric Sirois-Tanguay
   - Chapitre 03 : nettoyeur automatique (vue 3/4) + balai
   - Chapitre 04 : nettoyeur automatique (vue 3/4) + filtre
   - CHapitre 05 : nettoyeur automatique (vue 3/4) + filtreur externe
-  Logiciels utilisés :
-  - Affinity
 - Cédric Sirois-Tanguay : <br>
   Assets :
   - Chapitre 01 : nettoyeur (vue de coté) + personne nettoye la piscine + personnage ouvrant un balais + télévision
