@@ -16,6 +16,8 @@
     height: 100vh;
     padding: 2.5% 7.5%;
 }
+
+/* gradient on top and at the bottom to give a smoother transition between chapters */
 #ch05::after {
     content: "";
     position: absolute;
@@ -27,6 +29,21 @@
         linear-gradient(to top, var(--color-fifth) 0%, rgba(11, 49, 78, 0) 90px);
 }
 
+#ch05-content-container {
+    z-index: 1;
+}
+
+/* #region water background */
+
+/*
+    Water background :
+    - Simulates moving waves underwater
+    - Target of GSAP animation (idle : keeps playing even if the user does nothing)
+    - Multiple circular gradients to highlight rays of light coming from above
+    - Using SRGB to blend colors more smoothly 
+    - Using a filter to smooth even more the circular gradients and to boost the colors a little bit 
+    - Using brightness() to darken the gradients a little bit to simulate less light coming in
+*/
 #ch05-water-bg {
     position: absolute;
 
@@ -64,22 +81,19 @@
     filter: blur(7px) contrast(1.32) brightness(0.3);
 }
 
-#ch05-content-container {
-    z-index: 1;
-}
+/* #endregion*/
+
+/* #region text areas */
 
 #ch05-text-container {
     padding: 0 5%;
 }
 
-#ch05-cleaner-img {
-    max-width: 400px;
-    transform-origin: 50% 50%;
-    display: block;
-}
-
+/* Changes color of title */
 #ch05-title {
-    transform: translateX(-20px);
+    position: relative;
+    width: 75%;
+
     color: var(--color-white);
 }
 
@@ -88,12 +102,114 @@
     z-index: 1;
 }
 
-#ch05-text01 {
+/* Changes color of texts */
+#ch05-text01,
+#ch05-text02 {
     color: var(--color-white);
+    text-align: justify;
+
+    font-size: 1.25rem;
+
     z-index: 1;
 }
 
-#ch05-text02 {
-    color: var(--color-white);
+/* #endregion*/
+
+/* #region images */
+
+/* Images displayed in flex to center them horizontally */
+#ch05-imgbox {
+    height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Centered origin point on cleaner */ 
+#ch05-cleaner-img {
+    max-width: 300px;
+
+    transform-origin: 50% 50%;
+    display: block;
+}
+
+/* Centered image and highlight */
+#ch05-object {
+    max-width: 300px;
+    max-height: 300px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
     z-index: 1;
 }
+
+/* Yellow circle behind filter */
+#ch05-object-highlight {
+    position: absolute;
+
+    background-color: var(--color-secondary);
+
+    width: clamp(180px, 24vw, 320px);
+    aspect-ratio: 1 / 1;
+
+    opacity: 0;
+
+    border-radius: 50%;
+    z-index: 0;
+    
+    transform: scale(0.2);
+    pointer-events: none;
+}
+
+/* Centered origin point */ 
+#ch05-object-img {
+    width: 100%;
+    transform-origin: 50% 50%;
+    display: block;
+}
+
+/* #endregion */
+
+/* #region media queries */
+
+/* Mobile mode */
+@media screen and (max-width: 767px) {
+
+    /* Aligns every chapter 02 element in the center */
+    #ch05 {
+        align-items: center;
+    }
+
+    /* Positions the title in the center top of the screen and adjusts its size*/
+    #ch05-title {
+        margin-top: 3rem;
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+
+        width: 100%;
+
+        text-align: center;
+        font-size: 1.25em;
+    }
+
+    /* Aligns all of the ch05 content */
+    #ch05-content-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    /* Aligns text and resizes it */
+    #ch05-text01, #ch05-text02 {
+        font-size: 0.75rem;
+        width: 100%;
+        gap: 0;
+    }
+
+    #ch05-imgbox {
+        width: 100%;
+    }
+}
+
+/* #endregion */
