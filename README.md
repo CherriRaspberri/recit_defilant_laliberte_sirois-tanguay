@@ -18,3 +18,15 @@ Créé par Olivier Laliberté et Cédric Sirois-Tanguay
   - Chapitre 01 : nettoyeur (vue de coté) + personne nettoye la piscine + personnage ouvrant un balais + télévision
   - Chapitre 06 : diagramme + conseil
   - Chapitre 07 : rencontre balais + rencontre nettoyeur + poigner de main + le point t'intérogation
+
+## Où trouver quoi
+
+| Élément | Chapitre | Fichier et ligne | Qui |
+|---|---|---|---|
+| La dataviz et l'appel à l'API | Toute les chapitres | main.js L.35 | Olivier |
+| L'extension GSAP | Toute les chapitres | index.html L.68 à 74 | Olivier |
+| Le moment surprenant | Nettoyeur de piscine | ch-02.js et L.153 à 194 | Olivier |
+| Le navigateur de chapitres (Vue) | Toute les chapitres | navigation.js et L.6 | Olivier |
+| La barre de progression (Vue) | Toute les chapitres | navigation.js et L.50 | Cédric |
+| Le média animable de chacun | Toute les chpitres | assets\images | Olivier et Cédric |
+| Le mouvement réduit | 01-06-07 | ch-06.js et L.44 | Cédric |

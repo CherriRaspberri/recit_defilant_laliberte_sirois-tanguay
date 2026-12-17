@@ -55,6 +55,22 @@ export function createMedia(chapter) {
 export function animate() {
   gsap.registerPlugin(ScrollTrigger);
 
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Si mouvement réduit : évite les translations
+  if (reducedMotion) {
+    // Affiche directement les éléments sans mouvement ni translation
+    gsap.set("#ch01-title, #ch01-content-container, #ch01-text p, #ch01 img", {
+      opacity: 1,
+      x: 0,
+      y: 0,
+      scale: 1,
+      rotation: 0,
+      clearProps: "transform"
+    });
+    return;
+  }
+
 // État initial : le titre reste visible en permanence
 gsap.set("#ch01-title", { opacity: 1, y: 0 });
 gsap.set("#ch01-p1, #ch01-p2, #ch01-p3", { opacity: 0, y: 20 });
