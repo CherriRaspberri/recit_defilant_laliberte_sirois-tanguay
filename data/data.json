@@ -116,14 +116,14 @@
                             "container_class": "cleaner",
                             "container_id": "cleaner",
                             "id": "cleaner-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_dessus.png",
+                            "src": "./assets/images/ch-02/nettoyeur_vue_dessus.webp",
                             "alt": "Nettoyeur automatique"
                         },
                         {
                             "type": "image",
                             "has_container": false,
                             "id": "drainer-img",
-                            "src": "./assets/images/ch-02/temp_pool_drain.png",
+                            "src": "./assets/images/ch-02/drain.webp",
                             "alt": "Drain de piscine"
                         }
                     ]
@@ -162,7 +162,7 @@
                             "container_class": "cleaner",
                             "container_id": "",
                             "id": "ch03-cleaner-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
+                            "src": "./assets/images/ch-03/nettoyeur_vue_trois_quart.webp",
                             "alt": "Nettoyeur automatique"
                         }
                     ],
@@ -206,7 +206,7 @@
             "blocs": [
                 {
                     "type": "content-container",
-                    "id": "ch03-content-container"
+                    "id": "ch04-content-container"
                 },
                 {
                     "type": "imgbox",
@@ -221,7 +221,7 @@
                             "container_class": "object",
                             "container_id": "ch04-object",
                             "id": "ch04-object-img",
-                            "src": "./assets/images/temp/OL_piece_02.png",
+                            "src": "./assets/images/ch-04/piece_02.webp",
                             "alt": "Pièce 02 - Filtre"
                         },
                         {
@@ -230,7 +230,7 @@
                             "container_class": "cleaner",
                             "container_id": "",
                             "id": "ch04-cleaner-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
+                            "src": "./assets/images/ch-04/nettoyeur_vue_trois_quart.webp",
                             "alt": "Nettoyeur automatique"
                         }
                     ]
@@ -297,7 +297,7 @@
                             "container_class": "cleaner",
                             "container_id": "",
                             "id": "ch05-cleaner-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
+                            "src": "./assets/images/ch-05/nettoyeur_vue_trois_quart.webp",
                             "alt": "Nettoyeur automatique"
                         },
                         {
@@ -306,7 +306,7 @@
                             "container_class": "object",
                             "container_id": "ch05-object",
                             "id": "ch05-tank-img",
-                            "src": "./assets/images/temp/OL_filtreur.png",
+                            "src": "./assets/images/ch-05/exterior_filter.webp",
                             "alt": "Pièce 03 - Filtreur externe"
                         }
                     ]
