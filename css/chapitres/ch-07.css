@@ -131,31 +131,63 @@
     object-fit: contain;
   }
 }
-
+/*Mobile*/
 @media (max-width: 600px) {
   #ch07 #ch07-text-container {
-    padding: 3vh 15% 0 5%; 
+    padding: 3vh 18px 0 18px;
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    box-sizing: border-box;
   }
 
   #ch07 #ch07-title h2 {
     font-size: 2.1rem;
+    padding: 4vh 0 8px 0;
+    text-align: center;
   }
 
   #ch07 #ch07-text {
-    min-height: 230px; 
+    min-height: 220px;
+    padding-top: 10px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
   }
 
   #ch07 #ch07-p1,
-  #ch07 #ch07-p2,
-  #ch07 #ch07-p3 {
+  #ch07 #ch07-p2 {
     font-size: 1.25rem;
     line-height: 1.35;
+    padding-top: 6px;
+    margin: 4px 0;
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  #ch07 #ch07-p3,
+  #ch07 #ch07-text p:not(#ch07-p1):not(#ch07-p2) {
+    font-size: 1.25rem;
+    line-height: 1.35;
+    padding-top: 6px;
+    margin: 4px 0;
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  #ch07 .gros-mais {
+    font-size: 5.5rem;
   }
 
   #ch07 .images_ch7 {
     top: 72%;
-    left: 46%;
-    width: 84vw;
-    height: 39vh;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 96vw;
+    height: 44vh;
+    object-fit: contain;
+    padding-bottom: 20vh;
   }
 }
