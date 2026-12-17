@@ -85,6 +85,7 @@ Régler les soucis qui vont être découvert au cours. Terminer l'esthétique ma
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 J'ai posé des questions pour me défaire de mon problème de mobile avec mon chapitre 01. Ma télévison ne voulait pas cadrer la première image seulement. J'ai appris plus sur le css mobile.
 
+
 ## Questions cinquième semaine :
 
 ### Qu'est-ce que j'ai accompli depuis le dernier bloc?
@@ -102,6 +103,17 @@ Amélioration de ma version mobile et régler les petits problèmes.
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Non je n'ai pas utilisé.
 
+## Bilan final
+
+### Mon plus grand défi dans ce projet, et comment je l'ai surmonté.
+Je dirais que j'ai dû apprendre à utiliser le JSON, et je me suis informé soit en te posant des questions, soit en consultant les notes de cours.
+### Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code), et pourquoi.
+Avoir réussi mon idée de faire une télévision qui change d'image au défilement comme une vraie télé, car c'était vraiment l'image que j'avais en tête et le résultat correspond exactement à ce que je pensais.
+### Notre collaboration : une chose qui a bien marché en équipe, et une chose que je ferais autrement.
+- Ce qui a bien fonctionné, c'était d'avoir l'idée et de faire le plan de match au début, puis de faire le storyboard et la répartition des tâches.
+- Ce que je ferais autrement, ça serait de m'y prendre plus à l'avance avec les animations, car le temps que je finisse les animations, j'étais souvent dans le rush pour faire ce qui était demandé pour la semaine suivante.
+### Ce que j'ai appris dans ce projet et que je vais réutiliser.
+J'ai appris GSAP, des éléments de Vue et le JSON. Ce que je réutiliserais, c'est GSAP : je l'ai bien compris dès le début, et une fois qu'on maîtrise GSAP, ça va vite.
 
 ## QA croisée (QA que j'ai fait du récit d'une autre équipe)
 

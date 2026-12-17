@@ -40,8 +40,24 @@ export function createMedia(chapter) {
 // section : l'élément <section> de ce chapitre.
 export function animate() {
 gsap.registerPlugin(ScrollTrigger);
-gsap.registerPlugin(ScrollTrigger);
 
+  // Si mouvement réduit : tout est déjà visible et le diagramme n'est pas rogné
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (reducedMotion) {
+    gsap.set("#ch06-title, #ch06-p1, #ch06-p2, #diagramme, #conseil", {
+      opacity: 1,
+      x: 0,
+      y: 0,
+      scale: 1,
+      rotation: 0,
+      clipPath: "inset(0% 0% 0% 0%)",
+      clearProps: "transform"
+    });
+    gsap.set(".gros-mais", { opacity: 0 });
+    return;
+  }
+  
   // État initial : tout est invisible
   gsap.set("#ch06-title", { opacity: 0, y: -20 });
   gsap.set(".gros-mais", { opacity: 0, scale: 0.7 });

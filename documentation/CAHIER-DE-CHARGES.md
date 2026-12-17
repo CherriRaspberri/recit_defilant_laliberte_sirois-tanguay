@@ -40,10 +40,10 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Chapitres 2 - 3 - 4 - 5 | Olivier | Contenu, intégration, animations |
 | Média animable (nettoyeur + pièces) : Image en calques | Olivier | Préparation et intégration |
 | Média animable (Piscine) : Image en calques | Olivier | Préparation et intégration |
-| Composant Vue : navigateur de chapitres | Cédric : Barre de progression | Olivier : Navigation |
-| *Fetch* externe et dataviz | Olivier | |
-| Chargement des chapitres (JSON) | Cédric | |
-| Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
+| Composant Vue : navigateur de chapitres | Olivier et Cédric | Olivier : Navigation Cédric : Barre de progression |
+| *Fetch* externe et dataviz | Olivier | Aller chercher les informations externe du site |
+| Chargement des chapitres (JSON) | Olivier | Faire que le html apparait avec JSON |
+| Structure commune (HTML, CSS de base, mise en page) | Ensemble | Créer et placer les éléments au bon endroit |
 | Extension GSAP : SplitText : chapitres 2 - 3 - 4 - 5 | Olivier | Effet de glissade sur le texte |
 | Extension GSAP : ScrambleText : chapitres 3 - 4 - 5 | Olivier | Effet de scramble sur le texte lors de la découverte des chapitres |
 | Extension GSAP : MotionPath : chapitres 3 - 4 - 5 | Olivier | Effet de déplacement à des points précis avec les composantes du nettoyeur  |
