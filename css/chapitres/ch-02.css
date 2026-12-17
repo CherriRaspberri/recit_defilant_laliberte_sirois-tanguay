@@ -29,7 +29,6 @@
 */
 #ch02-textbox {
     width: 70%;
-    max-width: none;
 
     padding-left: 5%;
 
@@ -166,7 +165,7 @@
         radial-gradient(ellipse at 25% 35%, rgba(255, 255, 255, 0.30) 0%, transparent 40%),
         radial-gradient(ellipse at 75% 65%, rgba(210, 255, 250, 0.25) 0%, transparent 45%),
         radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, 0.20) 0%, transparent 60%);
-    background-size: 100% 100%; 
+    background-size: 100% 100%;
     mix-blend-mode: screen;
 }
 
@@ -206,14 +205,16 @@
 */
 #cleaner {
     position: absolute;
-    top: 20%;
+    top: 50%;
     left: 0%;
 
+    transform-origin: 50% 50%;
+
     width: var(--cleaner-size);
-    
+
     transform: translate(-50%, -50%);
     transform-origin: 50% 50%;
-    
+
     pointer-events: none;
 }
 
@@ -238,20 +239,16 @@
     opacity: 0.45;
     clip-path: inset(0 100% 0 0);
 
-    -webkit-mask-image: linear-gradient(
-        to bottom,
-        transparent 0%,
-        black 15%,
-        black 85%,
-        transparent 100%
-    );
-    mask-image: linear-gradient(
-        to bottom,
-        transparent 0%,
-        black 15%,
-        black 85%,
-        transparent 100%
-    );
+    -webkit-mask-image: linear-gradient(to bottom,
+            transparent 0%,
+            black 15%,
+            black 85%,
+            transparent 100%);
+    mask-image: linear-gradient(to bottom,
+            transparent 0%,
+            black 15%,
+            black 85%,
+            transparent 100%);
 }
 
 #drainer-img {
@@ -263,6 +260,71 @@
     min-width: 150px;
 
     z-index: -1;
+}
+
+/* #endregion */
+
+/* #region Media queries*/
+
+/* Mobile mode */
+@media screen and (max-width: 767px) {
+
+    /* Aligns every chapter 02 element in the center */
+    #ch02 {
+        align-items: center;
+    }
+
+    /* Positions the title in the center top of the screen and adjusts its size*/
+    #ch02-title {
+        margin: 3rem 1.5rem 2rem 1.5rem;
+
+        text-align: center;
+        font-size: 1.5em;
+    }
+
+    /* Positions the text-content in the center and reduces their font size */
+    #ch02-textbox {
+        width: 100%;
+        /* Removes added padding for desktop mode */
+        padding: 0 1rem;
+
+        display: flex;
+        flex-direction: column;
+
+        font-size: 1em;
+    }
+
+    /* Resizes text-areas */
+    #ch02-textbox p {
+        max-width: 100%;
+        margin: 0.5rem;
+    }
+
+    /* Resizes pool */
+    #pool-container {
+        height: 100%;
+        background-size: 120px 120px;
+    }
+    #pool-container::before {
+        height: 20px;
+    }
+
+    /* Resizes cleaner + clean trail */
+    #cleaner {
+        width: 200px;
+    }
+    #clean-trail {
+        height: 100px;
+    }
+
+    /* Realigns drainer img */
+    #drainer-img {
+        top: 5%;
+        left: 60%;
+
+        max-width: 7.5%;
+        min-width: 100px;
+    }
 }
 
 /* #endregion */

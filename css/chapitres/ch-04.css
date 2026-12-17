@@ -173,3 +173,36 @@
     pointer-events: none;
 }
 /* #endregion */
+
+/* #region Media queries */
+
+/* Mobile mode */
+@media screen and (max-width: 767px) {
+
+    /* Aligns every chapter 02 element in the center */
+    #ch04 {
+        align-items: center;
+    }
+
+    /* Positions the title in the center top of the screen and adjusts its size*/
+    #ch04-title {
+        margin-top: 3rem;
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+
+        width: 100%;
+
+        text-align: center;
+        font-size: 1.25em;
+    }
+
+    #ch04-content-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #ch04-imgbox {
+        width: 100%;
+    }
+}
+/* #endregion */

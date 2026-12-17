@@ -17,46 +17,53 @@
 
 <body>
     <main id="recit">
-        <!-- #region Vue components - Olivier Laliberte -->
-        <!-- Chapter navigation (Vue component) -->
-        <div id="chapter-navigation" v-cloak>
-            <nav class="chapter-nav shrikhand-regular">
-                <ul>
-                    <li v-for="(chapter, index) in chapters" :key="chapter.id">
-                        <a :href="'#' + chapter.id" :class="{
+        <!-- #region burger menu button -->
+        <button id="mobile-menu-toggle" type="button">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+        </button>
+
+        <!-- #region burger menu + Vue components - Olivier Laliberte -->
+        <div id="mobile-menu">
+            <!-- Chapter navigation (Vue component) -->
+            <div id="chapter-navigation" v-cloak>
+                <nav class="chapter-nav shrikhand-regular">
+                    <ul>
+                        <li v-for="(chapter, index) in chapters" :key="chapter.id">
+                            <a :href="'#' + chapter.id" :class="{
                             'active': index === activeChapterIndex
                         }" @click.prevent="goTo(chapter.id)">
-                            <!-- Active chapter indicator : only shows the number, not the full ID -->
-                            {{ chapter.id.replace(/^ch/, "") }}
-                        </a>
-                    </li>
-                </ul>
-            </nav>
-        </div>
+                                <!-- Active chapter indicator : only shows the number, not the full ID -->
+                                {{ chapter.id.replace(/^ch/, "") }}
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
 
-        <!-- API widget (Vue component) -->
-        <div class="pool-weather-widget">
-            <!-- Widget image : returns either a ready or waiting image depending on if isGoodPoolWeather is true or false -->
-            <img class="pool-weather-icon"
-                :src="isGoodPoolWeather() ? './assets/images/widget_sun.svg' : './assets/images/widget_rain.svg'"
-                :alt="isGoodPoolWeather() ? 'Soleil' : 'Pluie'" />
+            <!-- API widget (Vue component) -->
+            <div class="pool-weather-widget">
+                <!-- Widget image : returns either a ready or waiting image depending on if isGoodPoolWeather is true or false -->
+                <img class="pool-weather-icon"
+                    :src="isGoodPoolWeather() ? './assets/images/widget_sun.svg' : './assets/images/widget_rain.svg'"
+                    :alt="isGoodPoolWeather() ? 'Soleil' : 'Pluie'" />
 
-            <!-- Widget information : displays the weather status and other relevant information -->
-            <div class="pool-weather-info-container" v-cloak>
-                <p class="pool-weather-text contrail-one-regular">
-                    {{ isGoodPoolWeather() ? "Va dehors et utilise ton nettoyeur!" : "Attends qu'il fasse plus beau."
-                    }}
-                </p>
-                <p class="pool-weather-stats contrail-one-regular">
-                    {{ temperature }}°C | {{ rain > 0 ? `Pluie (${rain} mm)` : "Pas de pluie" }}
-                </p>
+                <!-- Widget information : displays the weather status and other relevant information -->
+                <div class="pool-weather-info-container" v-cloak>
+                    <p class="pool-weather-text contrail-one-regular">
+                        {{ isGoodPoolWeather() ? "Va dehors et utilise ton nettoyeur!" : "Attends qu'il fasse plus beau." }}
+                    </p>
+                    <p class="pool-weather-stats contrail-one-regular">
+                        {{ temperature }}°C | {{ rain > 0 ? `Pluie (${rain} mm)` : "Pas de pluie" }}
+                    </p>
+                </div>
             </div>
         </div>
 
         <div id="barre-progression">
             <div class="progression" :style="{ transform: 'scaleX(' + progress + ')' }"></div>
         </div>
-
     </main>
 
     <!-- #region JS imports -->

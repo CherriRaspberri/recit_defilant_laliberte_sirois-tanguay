@@ -162,7 +162,7 @@
                             "container_class": "cleaner",
                             "container_id": "",
                             "id": "ch03-cleaner-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
+                            "src": "./assets/images/ch-03/nettoyeur_vue_trois_quart.webp",
                             "alt": "Nettoyeur automatique"
                         }
                     ],
@@ -206,7 +206,7 @@
             "blocs": [
                 {
                     "type": "content-container",
-                    "id": "ch03-content-container"
+                    "id": "ch04-content-container"
                 },
                 {
                     "type": "imgbox",
@@ -230,7 +230,7 @@
                             "container_class": "cleaner",
                             "container_id": "",
                             "id": "ch04-cleaner-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
+                            "src": "./assets/images/ch-04/nettoyeur_vue_trois_quart.webp",
                             "alt": "Nettoyeur automatique"
                         }
                     ]
@@ -297,7 +297,7 @@
                             "container_class": "cleaner",
                             "container_id": "",
                             "id": "ch05-cleaner-img",
-                            "src": "./assets/images/temp/OL_nettoyeur_vue_trois_quart.png",
+                            "src": "./assets/images/ch-05/nettoyeur_vue_trois_quart.webp",
                             "alt": "Nettoyeur automatique"
                         },
                         {

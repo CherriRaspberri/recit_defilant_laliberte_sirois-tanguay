@@ -47,66 +47,66 @@ export function createNavigation(chapterList) {
 }
 
 export function createProgressBar() {
-    return Vue.createApp({
+  return Vue.createApp({
 
-        data() {
-            return {
-                progress: 0,
-                currentColor: '#FFFFFF' // Couleur par défaut (Chapitre 1 en blanc)
-            }
-        },
+    data() {
+      return {
+        progress: 0,
+        currentColor: '#FFFFFF' // Couleur par défaut (Chapitre 1 en blanc)
+      }
+    },
 
-        methods: {
-            updateProgress() {
-                const max = document.documentElement.scrollHeight - window.innerHeight;
-                this.progress = max > 0 ? window.scrollY / max : 0;
-            }
-        },
+    methods: {
+      updateProgress() {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        this.progress = max > 0 ? window.scrollY / max : 0;
+      }
+    },
 
-        mounted() {
-            window.addEventListener("scroll", this.updateProgress, {
-                passive: true
+    mounted() {
+      window.addEventListener("scroll", this.updateProgress, {
+        passive: true
+      });
+      this.updateProgress();
+
+      // Enregistrement des couleurs par chapitre
+      const chapterColors = {
+        "ch01": "#FFFFFF", // Blanc
+        "ch02": "#00d2ff", // Bleu piscine
+        "ch03": "#00a8cc", // Variante bleu piscine plus prononcée
+        "ch04": "#48cae4", // Variante bleu piscine plus douce
+        "ch05": "#03045e", // Variante bleu piscine claire
+        "ch06": "#FFFFFF", // Blanc
+        "ch07": "#FFFFFF"  // Blanc
+      };
+
+      // Utilisation de ScrollTrigger pour détecter le chapitre visible
+      if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+        gsap.registerPlugin(ScrollTrigger);
+
+        document.querySelectorAll("section[id^='ch']").forEach((section) => {
+          const chapterId = section.getAttribute("id");
+          const color = chapterColors[chapterId];
+
+          if (color) {
+            ScrollTrigger.create({
+              trigger: section,
+              start: "top center",
+              end: "bottom center",
+              onEnter: () => { this.currentColor = color; },
+              onEnterBack: () => { this.currentColor = color; }
             });
-            this.updateProgress();
+          }
+        });
+      }
+    },
 
-            // Enregistrement des couleurs par chapitre
-            const chapterColors = {
-                "ch01": "#FFFFFF", // Blanc
-                "ch02": "#00d2ff", // Bleu piscine
-                "ch03": "#00a8cc", // Variante bleu piscine plus prononcée
-                "ch04": "#48cae4", // Variante bleu piscine plus douce
-                "ch05": "#03045e", // Variante bleu piscine claire
-                "ch06": "#FFFFFF", // Blanc
-                "ch07": "#FFFFFF"  // Blanc
-            };
-
-            // Utilisation de ScrollTrigger pour détecter le chapitre visible
-            if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
-                gsap.registerPlugin(ScrollTrigger);
-
-                document.querySelectorAll("section[id^='ch']").forEach((section) => {
-                    const chapterId = section.getAttribute("id");
-                    const color = chapterColors[chapterId];
-
-                    if (color) {
-                        ScrollTrigger.create({
-                            trigger: section,
-                            start: "top center",
-                            end: "bottom center",
-                            onEnter: () => { this.currentColor = color; },
-                            onEnterBack: () => { this.currentColor = color; }
-                        });
-                    }
-                });
-            }
-        },
-
-        // Template Vue pour appliquer la couleur et la largeur dynamiques
-        template: `
+    // Template Vue pour appliquer la couleur et la largeur dynamiques
+    template: `
             <div class="barre-container" style="position: fixed; top: 0; left: 0; width: 100%; height: 5px; z-index: 9999;">
                 <div :style="{ width: (progress * 100) + '%', backgroundColor: currentColor, height: '100%', transition: 'background-color 0.4s ease' }"></div>
             </div>
         `
 
-    }).mount("#barre-progression");
+  }).mount("#barre-progression");
 }
