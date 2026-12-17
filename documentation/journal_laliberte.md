@@ -34,7 +34,7 @@ Déconstruction sur comment un nettoyeur de piscines automatique fonctionne.
 - Objet composé de plusieurs micro-éléments qui chacun ont des micros-animations.
 - [Montage de pièces](https://www.awwwards.com/inspiration/scroll-hhhusher)
 ---
-## PRÉPRODUCTION : 
+## PRÉPRODUCTION (Partie 01)
 
 ### Qu'est-ce que j'ai accompli depuis le dernier bloc?
 J'ai fait ma section d'animations dans le storyboard et j'ai écrit la majorité du cahier de charges (section 1 - 2 - 3 partiellement, avec mes parties - 4 - 5 - 6 - 7 - 8 - 9 partiellement, avec mes parties - 10)
@@ -51,7 +51,6 @@ Créer les assets dans illustrator pour pouvoir commencer à animer. Une fois te
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Aucune IA n'a été utilisée de mon côté.
 
----
 
 ## PRODUCTION ( partie 02 )
 
@@ -75,7 +74,6 @@ Commencer les animations + mise en marche de mes chapitres (animations).
 ### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 Aucune IA n'a été utilisée de mon côté.
 
----
 
 ## PRODUCTION ( partie 03 )
 
@@ -139,3 +137,33 @@ Aucune IA n'a été utilisée de mon côté.
 - Dépôt testé (Dépot GitHub du récit de l'autre équipe) : [Lien vers le dépot](https://github.com/lapriseml/recit-defilant-marie-lili-emmanuel)
 - Récit testé (Site web live du récit de l'autre équipe) : [Lien vers le site web](https://lapriseml.github.io/recit-defilant-marie-lili-emmanuel/)
 - Mon rapport de tests croisés : [(le lien de l'issue « Rapport de tests : Prénom »)](https://github.com/lapriseml/recit-defilant-marie-lili-emmanuel/issues/73)
+
+## REMISE FINALE (partie 05)
+
+### Qu'est-ce que j'ai accompli depuis le dernier bloc?
+ANIMATIONS :
+- J'ai complété les animations GSAP du chapitre 05.
+
+MODE MOBILE :
+- J'ai complété le portage mobile (positionnement + animations) du chapitre 02.
+- J'ai complété le portage mobile (positionnement + animations) du chapitre 03.
+- J'ai complété le portage mobile (positionnement + animations) du chapitre 04.
+- J'ai complété le portage mobile (positionnement + animations) du chapitre 05.
+
+COMPOSANTS VUE :
+- J'ai créé et animé un burger menu pour les composants Vue en mode mobile.
+
+GITHUB :
+- J'ai pull tout mon travail sur GitHub.
+
+### Quelle a été ma principale difficulté et comment je l'ai surmontée?
+Ma principale difficulté fût d'adapter tout les éléments réalisés au format mobile. La plupart de mes éléments étaient codés en desktop seulement, sans penser au mobile.
+
+### Qu'est-ce que j'ai appris que je ne savais pas avant?
+J'ai appris comment utiliser GSAP de manière responsive.
+
+### Quelle est ma prochaine étape concrète?
+- Aller me coucher.
+
+### Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+Aucune IA n'a été utilisée de mon côté.
