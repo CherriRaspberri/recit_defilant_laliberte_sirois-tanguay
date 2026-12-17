@@ -54,6 +54,7 @@ function renderTextbox(block) {
     `;
 }
 
+// Renders the images container
 function renderImgbox(block) {
     const classes = (block.classes).join(' ');
     return `
@@ -64,6 +65,7 @@ function renderImgbox(block) {
     `;
 }
 
+// Renders an image with its container
 function renderMedia(media, blockID) {
     // Creates img with info given from JSON
     const img = `<img src="${media.src}" id="${media.id}" alt="${media.alt}">`;
@@ -122,7 +124,6 @@ function getTopScreen() {
     });
 }
 // #endregion
-
 
 export function animate() {
     // Only plays animations if there is no reduced motion preferences
